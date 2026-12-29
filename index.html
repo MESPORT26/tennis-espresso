@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tennis Espresso · Your 90-second tennis break</title>
+<meta name="description" content="The day's top 10 tennis stories across the ATP, WTA and rising stars, in 90 seconds.">
+<meta property="og:title" content="Tennis Espresso">
+<meta property="og:description" content="Your 90-second tennis break: today's top 10 tennis stories.">
+<meta property="og:image" content="https://tennisespresso.com/logo.png">
+<link rel="icon" href="logo.png">
+<meta name="claude:search" content="Tennis Espresso is a quick tennis news app, your 90-second tennis break. Open on what is trending off court across the ATP and WTA top 100 and rising stars, filtered by tour, brief all 200 players at once, or follow players and open a short card for each: rank, Activity-style form rings, what to watch for, next match with head-to-head and game plan, results, news and off-court news with sources. Apple-like Liquid Glass design with light, thin Inter type: frosted panels over soft court-blue, lime and pink light, with a floating pill toolbar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,200..600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--base:light-dark(#f3f4f7,#0b0c10);--card:light-dark(#ffffff,#16181d);--glass:light-dark(rgba(255,255,255,.82),rgba(30,32,39,.78));
+--edge:light-dark(rgba(16,22,36,.07),rgba(255,255,255,.07));--line:var(--edge);
+--ink:light-dark(#10131a,#f2f4f8);--ink2:light-dark(#2b303b,#d4d8e1);--mute:light-dark(#687081,#949bab);
+--sep:light-dark(rgba(16,22,36,.07),rgba(255,255,255,.07));--fill:light-dark(#e9ebf0,#23262e);
+--blue:light-dark(#2357f5,#6f90ff);--lime:light-dark(#a8d80c,#c8f73b);--ball:light-dark(#4f6b00,#c8f73b);
+--pink:light-dark(#e3306a,#ff6a98);--mint:light-dark(#0a9d63,#36d99a);--coral:light-dark(#e8432f,#ff6e60);--violet:light-dark(#5b4ee6,#9d92ff);
+--tint:var(--blue);--clay:var(--coral);
+--sh:light-dark(0 1px 2px rgba(16,24,40,.05),0 0 #0000);--sh2:light-dark(0 1px 2px rgba(16,24,40,.04),0 0 #0000),light-dark(0 8px 24px rgba(16,24,40,.06),0 0 #0000);
+--r:20px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--base)}
+body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.5 Inter,-apple-system,system-ui,sans-serif;font-weight:400;font-optical-sizing:auto;font-feature-settings:"cv11","ss01";-webkit-font-smoothing:antialiased;overflow-x:clip;background:transparent}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:420px;z-index:-1;pointer-events:none;background:
+ radial-gradient(420px 260px at 0% 0%,color-mix(in srgb,var(--blue) 14%,transparent),transparent 70%),
+ radial-gradient(380px 240px at 100% 0%,color-mix(in srgb,var(--lime) 18%,transparent),transparent 70%)}
+h1,h2,h3{margin:0;font-family:inherit;letter-spacing:-.025em;font-weight:700}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.gl{background:var(--card);border:1px solid var(--line);box-shadow:var(--sh2)}
+svg.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+@media(min-width:900px){html.pub .app{grid-template-columns:minmax(0,520px);justify-content:center}html.pub .main,html.pub .dock{display:none!important}html.pub .rail{position:relative;height:auto;overflow:visible;border:0}}
+html.pub #all,html.pub #fre,html.pub #add{display:none!important}
+</style>
+</head>
+<body>
+
+<style>
+.app{display:grid;grid-template-columns:minmax(0,1fr);min-height:100vh}
+.rail{position:relative;padding-bottom:24px}
+@media(min-width:900px){.app{grid-template-columns:372px minmax(0,1fr)}.rail{position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);background:color-mix(in srgb,var(--card) 45%,transparent)}}
+@media(max-width:899px){body.v-card .rail{display:none}body:not(.v-card) .main{display:none}}
+.top{position:absolute;top:18px;right:16px;display:flex;gap:8px;z-index:2}
+.cb{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:var(--ink);transition:transform .15s}
+.cb:active{transform:scale(.94)}
+#add{background:var(--blue);color:#fff;border-color:transparent;box-shadow:0 4px 12px color-mix(in srgb,var(--blue) 30%,transparent)}
+.cb svg{width:19px;height:19px}
+.lt{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:750;padding:24px 100px 0 20px;letter-spacing:-.035em;line-height:1.15}
+.lt::before{content:"";width:26px;height:26px;border-radius:50%;flex:none;background:
+ radial-gradient(circle at -42% 50%,transparent 58%,rgba(255,255,255,.95) 60% 66%,transparent 68%),
+ radial-gradient(circle at 142% 50%,transparent 58%,rgba(255,255,255,.95) 60% 66%,transparent 68%),
+ radial-gradient(circle at 35% 30%,#dcff5a,#9fcc00);box-shadow:0 2px 6px rgba(120,160,0,.35)}
+.tag{margin:0;padding:4px 20px 20px 56px;color:var(--mute);font-size:15px}
+.grp{margin:0 16px 24px;border-radius:var(--r);overflow:hidden;list-style:none;padding:0}
+.row{display:flex;align-items:center;gap:12px;width:100%;border:0;background:none;text-align:left;padding:11px 16px;position:relative;min-height:44px;transition:background .15s}
+.row:hover{background:color-mix(in srgb,var(--fill) 55%,transparent)}
+li+li>.row::before,.row+.row::before{content:"";position:absolute;top:0;left:68px;right:0;border-top:1px solid var(--sep)}
+.row .tx{flex:1;display:grid;gap:1px}
+.row .t1{font-weight:600;font-size:16px;letter-spacing:-.01em}
+.row .t2{font-size:13.5px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row.on{background:color-mix(in srgb,var(--blue) 9%,transparent)}
+.row.on::after{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:0 3px 3px 0;background:var(--blue)}
+.av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:14px;color:#fff;flex:none;letter-spacing:.01em}
+.av.atp{background:linear-gradient(150deg,#6a95ff,#2357f5)}.av.wta{background:linear-gradient(150deg,#ff7aa6,#e3306a)}
+.rc{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--mute)}
+.dot{width:7px;height:7px;border-radius:50%;display:inline-block;margin-left:7px;vertical-align:middle}
+.dot.fresh{background:var(--mint)}.dot.load{background:var(--lime);animation:p .8s infinite alternate}
+@keyframes p{to{opacity:.25}}
+.tabs{margin:0 16px 14px;display:flex;background:var(--fill);border-radius:14px;padding:3px}
+.tabs button{flex:1;border:0;background:none;min-height:38px;border-radius:11px;font-size:14.5px;font-weight:500;color:var(--mute);transition:background .2s,color .2s}
+.tabs button[aria-pressed=true]{background:var(--card);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(16,24,40,.1),0 0 0 .5px rgba(16,24,40,.04)}
+.tabs.tf{background:none;padding:0;gap:6px;margin:0 0 18px;padding:0 16px;overflow-x:auto;scrollbar-width:none}
+.tabs.tf::-webkit-scrollbar{display:none}
+.tf button{flex:none;font-size:14px;padding:0 12px;min-height:34px;border-radius:999px;white-space:nowrap;border:1px solid var(--line);background:var(--card);color:var(--ink2);font-weight:500}
+.tf button[aria-pressed=true]{background:var(--ink);color:var(--base);border-color:transparent;box-shadow:none;font-weight:600}
+.tf button[data-tf=atp][aria-pressed=true]{background:var(--blue);color:#fff}
+.tf button[data-tf=wta][aria-pressed=true]{background:var(--pink);color:#fff}
+.tf button[data-tf=rising][aria-pressed=true]{background:var(--lime);color:#14200a}
+.tf button[data-tf=mine][aria-pressed=true]{background:var(--violet);color:#fff}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:0 16px 12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 14px;min-height:34px;font-size:14px;white-space:nowrap;font-weight:500}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--base)}
+ul.grp.gl:has(>.fi){background:none;border:0;box-shadow:none;overflow:visible;display:grid;gap:10px;border-radius:0}
+.fi{padding:16px 18px 16px 58px;position:relative;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);animation:fin .35s ease-out both}
+.fi:nth-child(2){animation-delay:.03s}.fi:nth-child(3){animation-delay:.06s}.fi:nth-child(4){animation-delay:.09s}.fi:nth-child(n+5){animation-delay:.12s}
+@keyframes fin{from{opacity:0;translate:0 6px}}
+.rkn2{position:absolute;left:0;top:15px;width:58px;text-align:center;font-size:26px;font-weight:700;letter-spacing:-.04em;line-height:1;color:color-mix(in srgb,var(--ink) 28%,transparent);font-variant-numeric:tabular-nums}
+.fi:nth-child(1) .rkn2{color:var(--blue)}.fi:nth-child(2) .rkn2{color:color-mix(in srgb,var(--blue) 70%,var(--pink))}.fi:nth-child(3) .rkn2{color:var(--pink)}
+.fh{display:flex;align-items:center;gap:8px}
+.fp{border:0;background:none;padding:0;font-weight:600;font-size:14px;display:flex;align-items:center;gap:6px;min-height:26px;text-align:left;color:var(--ink2)}
+.fp:hover{color:var(--blue)}
+.tt{font-size:10.5px;font-weight:650;letter-spacing:.05em;padding:2px 6px;border-radius:6px;line-height:1.35}
+.tt.atp{background:color-mix(in srgb,var(--blue) 13%,transparent);color:var(--blue)}.tt.wta{background:color-mix(in srgb,var(--pink) 13%,transparent);color:var(--pink)}.tt.rise{background:color-mix(in srgb,var(--lime) 28%,transparent);color:var(--ball)}
+.ty{margin-left:auto;font-size:12px;font-weight:500;color:var(--mute);white-space:nowrap}
+.fx{margin-top:4px;font-size:17px;line-height:1.35;font-weight:550;letter-spacing:-.015em;color:var(--ink);text-wrap:pretty}
+.fx.rep{font-style:normal}
+.fi .src{margin-top:6px;font-size:12.5px}
+.fst{padding:0 20px 12px;margin:0;font-size:14px;color:var(--mute)}
+.ffoot{text-align:center;font-size:13px;color:var(--mute);padding:0 20px 24px}
+.ffoot button{border:0;background:none;color:var(--blue);font-size:13px;font-weight:600;min-height:44px}
+.ffoot summary{cursor:pointer}
+.fol{margin-left:2px;border:0;border-radius:999px;padding:0 14px;min-height:30px;font-size:13px;font-weight:600;background:var(--blue);color:#fff}
+.fol.on{background:color-mix(in srgb,var(--blue) 12%,transparent);color:var(--blue)}
+.bulk .kv span:first-child{font-weight:600}
+.bbtn{display:block;width:100%;margin-top:14px;min-height:46px;border:0;border-radius:14px;background:var(--blue);color:#fff;font-size:15px;font-weight:600}
+.bbtn.stop{background:var(--fill);color:var(--ink)}
+.pli{display:flex;align-items:center}
+.pli .row{flex:1}
+.ckb{border:0;background:none;width:52px;height:48px;display:grid;place-items:center;flex:none}
+.ckb[aria-pressed=true] .ck{background:var(--blue);box-shadow:none}
+.pli+.pli{border-top:1px solid var(--sep)}
+.pli .row::before{display:none}
+
+</style>
+<div class="app">
+<aside class="rail" aria-label="Feed and players">
+  <header class="brand">
+    <div class="brow"><h1 class="wm"><img class="wmimg" src="logo.png" alt="Tennis Espresso" width="230" height="103"></h1>
+      <button class="cbtn" id="add" aria-label="Search players"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+      <button class="cbtn" id="all" aria-label="Refresh stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg><i class="bdot" id="bdot" hidden></i></button></div>
+    <p class="tagc">Your 90-second tennis break</p>
+    <div class="tabs" role="group" aria-label="View"><button id="tab-feed" aria-pressed="true">Off court</button><button id="tab-mine" aria-pressed="false">Player cards</button></div>
+  </header>
+  <div class="sheet0">
+  <div id="feedbox"></div>
+  <div id="tournbox"></div>
+  <ul class="grp gl" id="mine"></ul>
+  <div id="bulkbox"></div>
+  </div>
+  <nav class="bnav" aria-label="Sections">
+    <button id="nav-home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Home</span></button>
+    <button id="nav-tour"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>Tournaments</span></button>
+    <button id="nav-players"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .6 3.5 2.7 3.5 6"/></svg><span>Players</span></button>
+    <button id="nav-off"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>Off Court</span></button>
+  </nav>
+</aside>
+
+<main class="main">
+<style>
+.wrap{max-width:680px;margin:0 auto;padding:20px 0 120px}
+.hd{margin:0 16px 26px;padding:22px 22px 20px;border-radius:26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;position:relative;overflow:hidden;
+ background:linear-gradient(170deg,color-mix(in srgb,var(--blue) 12%,var(--card)),var(--card) 52%)}
+.hd:has(.k b.wta){background:linear-gradient(170deg,color-mix(in srgb,var(--pink) 12%,var(--card)),var(--card) 52%)}
+.k{display:flex;gap:8px;align-items:center;font-size:13px;font-weight:500;color:var(--mute)}
+.k b{padding:3px 8px;border-radius:7px;font-size:11px;font-weight:700;letter-spacing:.06em}
+.k b.atp{background:color-mix(in srgb,var(--blue) 14%,transparent);color:var(--blue)}.k b.wta{background:color-mix(in srgb,var(--pink) 14%,transparent);color:var(--pink)}
+.hd h2{font-size:clamp(34px,9vw,48px);font-weight:800;line-height:1;margin:12px 0 8px;letter-spacing:-.045em;text-wrap:balance}
+.rkn{font-size:14px;font-weight:500;color:var(--mute);font-variant-numeric:tabular-nums}
+.rkn b{color:var(--ink);font-size:20px;font-weight:700;letter-spacing:-.03em;margin-left:2px}
+.up{color:var(--mint);font-weight:600}.dn{color:var(--coral);font-weight:600}
+.rings{width:112px;height:112px}
+.rings circle{fill:none;stroke-width:11;stroke-linecap:round}
+.leg{grid-column:1/3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding-top:14px;border-top:1px solid var(--sep)}
+.leg div{display:grid;gap:2px}
+.leg span{font-size:12px;font-weight:500;color:var(--mute);display:flex;align-items:center;gap:6px}
+.leg span i{width:8px;height:8px;border-radius:50%}
+.leg b{font-size:24px;font-weight:700;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.hl2{grid-column:1/3;font-size:18px;font-weight:500;line-height:1.4;letter-spacing:-.015em;margin-top:-2px;color:var(--ink2);text-wrap:pretty}
+.hx{grid-column:1/3;font-size:14.5px;font-weight:600;background:color-mix(in srgb,var(--fill) 70%,transparent);border-radius:12px;padding:10px 12px}
+.hx span{color:var(--mute);font-weight:450}
+.status{grid-column:1/3;font-size:14px;font-weight:600;color:var(--blue)}
+.gh{font-size:17px;font-weight:700;margin:0 20px 10px;display:flex;align-items:center;gap:10px;letter-spacing:-.02em}
+.gh svg.ic{width:28px;height:28px;padding:6px;border-radius:9px;background:color-mix(in srgb,currentColor 14%,transparent);stroke-width:2}
+.inf{padding:15px 18px;position:relative}
+.inf+.inf::before{content:"";position:absolute;top:0;left:18px;right:0;border-top:1px solid var(--sep)}
+.kv{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.kv>span:last-child{color:var(--mute);text-align:right;font-variant-numeric:tabular-nums}
+.big{font-size:22px;font-weight:700;letter-spacing:-.03em}
+.sub{font-size:14px;color:var(--mute);margin-top:2px}
+.wt{list-style:none;margin:0;padding:0;counter-reset:w}
+.wt li{counter-increment:w;padding:15px 18px 15px 58px;position:relative;font-weight:500;font-size:17px;letter-spacing:-.015em;line-height:1.35}
+.wt li+li::before{content:"";position:absolute;top:0;left:58px;right:0;border-top:1px solid var(--sep)}
+.wt li::after{content:counter(w);position:absolute;left:18px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--lime);color:#14200a;font-weight:700;font-size:13px;display:grid;place-items:center}
+.pl{margin:0;padding:0;list-style:none}
+.pl li{padding-left:22px;position:relative;font-weight:450}
+.pl li+li{margin-top:8px}
+.pl li::before{content:"";position:absolute;left:3px;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--blue)}
+.cap{display:flex;height:8px;gap:3px;margin-top:10px}
+.cap i{display:block;border-radius:4px}
+.bb{display:inline-block;background:color-mix(in srgb,var(--coral) 14%,transparent);color:var(--coral);font-weight:650;font-size:11.5px;padding:3px 8px;border-radius:7px;margin-right:6px;vertical-align:1px}
+.wl{font-weight:700;font-size:11px;width:24px;height:24px;border-radius:8px;display:inline-grid;place-items:center;margin-right:10px;vertical-align:middle}
+.wl.w{background:color-mix(in srgb,var(--mint) 16%,transparent);color:var(--mint)}.wl.l{background:color-mix(in srgb,var(--coral) 14%,transparent);color:var(--coral)}
+.src{font-size:13px;color:var(--mute);margin-top:4px}.src a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+.rep{font-style:normal}
+.src.rep{font-style:normal}
+.none{color:var(--mute)}
+.sk{height:12px;border-radius:6px;margin:7px 0;background:linear-gradient(90deg,var(--fill) 30%,color-mix(in srgb,var(--fill) 40%,var(--card)) 50%,var(--fill) 70%) 0 0/300% 100%;animation:sh 1.3s linear infinite}
+@keyframes sh{to{background-position:-150% 0}}
+.ft{text-align:center;font-size:13px;color:var(--mute);padding:0 20px}
+.ft button{border:0;background:none;color:var(--blue);font-size:13px;font-weight:600;min-height:44px;padding:0 6px}
+.ft summary{cursor:pointer;display:inline-block;min-height:32px;line-height:32px}
+.ft a{display:block;color:var(--mute);padding:3px 0;overflow-wrap:anywhere}
+.err{color:var(--coral);padding:0 22px 14px;margin:0;font-size:14px}
+.go{display:block;width:calc(100% - 32px);margin:0 16px 26px;min-height:52px;border:0;border-radius:16px;background:var(--blue);color:#fff;font-weight:600;font-size:16px;box-shadow:0 6px 18px color-mix(in srgb,var(--blue) 28%,transparent);transition:transform .15s}
+.go:active{transform:scale(.98)}
+.empty{min-height:80vh;display:grid;place-items:center;text-align:center;color:var(--mute);padding:20px}
+.empty h2{font-size:30px;color:var(--ink);font-weight:750;letter-spacing:-.035em}
+.empty h2::before{content:"";display:block;margin:0 auto 18px;width:56px;height:56px;border-radius:50%;background:
+ radial-gradient(circle at -42% 50%,transparent 58%,rgba(255,255,255,.95) 60% 66%,transparent 68%),
+ radial-gradient(circle at 142% 50%,transparent 58%,rgba(255,255,255,.95) 60% 66%,transparent 68%),
+ radial-gradient(circle at 35% 30%,#dcff5a,#9fcc00);box-shadow:0 8px 24px rgba(120,160,0,.3)}
+.dock{position:fixed;bottom:max(18px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;gap:2px;padding:5px;border-radius:999px;z-index:10;background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);box-shadow:0 10px 30px rgba(10,15,30,.16),0 1px 3px rgba(10,15,30,.08)}
+@media(min-width:900px){.dock{left:calc(50% + 186px)}.dock .back{display:none}}
+.dock button{border:0;background:none;min-width:46px;height:44px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:6px;font-weight:600;font-size:15px;padding:0 12px;transition:background .15s}
+.dock button:hover,.dock button:active{background:var(--fill)}
+.dock .back{color:var(--blue)}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:var(--base);font-size:14px;font-weight:500;padding:10px 18px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30}
+.toast.on{opacity:1}
+
+</style>
+  <div class="wrap" id="card"></div>
+  <nav class="dock gl" aria-label="Player controls">
+    <button class="back" id="back" aria-label="Back"><svg class="ic" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>Back</button>
+    <button id="prev" aria-label="Previous player"><svg class="ic" viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg></button>
+    <button id="next" aria-label="Next player"><svg class="ic" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+    <button id="copy" aria-label="Copy summary"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg></button>
+  </nav>
+</main>
+</div>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:20;display:none}
+.sheet.on{display:block}
+.scrim{position:absolute;inset:0;background:rgba(5,8,15,.4);animation:fd .2s ease-out}
+@keyframes fd{from{opacity:0}}
+.panel{position:absolute;left:0;right:0;bottom:0;top:6vh;border-radius:28px 28px 0 0;display:flex;flex-direction:column;animation:u .32s cubic-bezier(.2,.9,.3,1);box-shadow:0 -10px 40px rgba(0,0,0,.15)}
+.panel::before{content:"";width:36px;height:5px;border-radius:3px;background:var(--fill);margin:8px auto 0;flex:none}
+@media(min-width:700px){.panel{left:50%;right:auto;top:8vh;bottom:8vh;width:460px;transform:translateX(-50%);border-radius:28px}.panel::before{display:none}}
+@keyframes u{from{translate:0 50px;opacity:0}}
+.ph{padding:12px 16px 10px;display:grid;gap:12px}
+.prow{display:flex;justify-content:space-between;align-items:center}
+.prow h2{font-size:17px;font-weight:700;letter-spacing:-.02em}
+.seg{display:flex;background:var(--fill);border-radius:12px;padding:3px}
+.seg button{flex:1;border:0;background:none;min-height:34px;border-radius:9px;font-size:14px;font-weight:500;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(16,24,40,.1)}
+.ph input{width:100%;min-height:42px;font-size:16px;padding:0 14px;border:0;border-radius:12px;background:var(--fill);outline-offset:0}
+.hint{font-size:13px;color:var(--mute);display:flex;justify-content:space-between;align-items:center}
+.hint button,.dn2{border:0;background:none;color:var(--blue);font-size:13px;font-weight:600;min-height:32px}
+.dn2{font-size:16px;font-weight:650;min-height:44px}
+#plist{overflow-y:auto;flex:1;margin:0 12px 12px;background:var(--card);border:1px solid var(--line);box-shadow:none;border-radius:18px}
+.panel #plist{background:transparent;border:0}
+.ck{width:24px;height:24px;border-radius:50%;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--mute) 60%,transparent);display:grid;place-items:center;font-size:13px;font-weight:800;color:#fff;transition:background .15s}
+.row[aria-pressed=true] .ck{background:var(--blue);box-shadow:none}
+.rk{width:26px;text-align:right;font-size:14px;font-weight:600;color:var(--mute);font-variant-numeric:tabular-nums}
+.pli .tx>span:first-child{font-weight:500;font-size:16px}
+.pli+.pli{border-top:0;box-shadow:0 -1px 0 var(--sep)}
+
+</style>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Add players">
+  <div class="scrim" id="scrim"></div>
+  <div class="panel gl">
+    <div class="ph">
+      <div class="prow"><span style="width:60px"></span><h2 id="sht">Follow players</h2><button class="dn2" id="done" style="width:60px">Done</button></div>
+      <div class="seg" role="group" aria-label="Tour"><button id="t-atp" aria-pressed="true">ATP</button><button id="t-wta" aria-pressed="false">WTA</button><button id="t-rising" aria-pressed="false">Rising</button></div>
+      <input id="q" type="search" placeholder="Search" aria-label="Search players" autocomplete="off">
+      <div class="hint"><span id="src">Starter list</span><button id="rk">Update rankings</button></div>
+    </div>
+    <ul class="grp" id="plist"></ul>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<style>
+/* ===== mockup layer ===== */
+:root{--brand:#1250f0;--brand2:#0a37c4;--lime:#d4f53c;--navy:#0b1b3a}
+.rail{padding:0!important;background:var(--bg)}
+.brand{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 10% 0%,#2f7bff 0%,var(--brand) 45%,var(--brand2) 100%);color:#fff;padding:max(18px,env(safe-area-inset-top)) 20px 58px}
+.brand::after{content:"";position:absolute;right:-70px;top:96px;width:260px;height:54px;background:var(--lime);transform:rotate(-40deg);border-radius:40px;opacity:.95}
+.brow{display:flex;align-items:center;gap:12px;position:relative;z-index:1}
+.logo{width:54px;height:72px;flex:none;display:block;margin-top:-14px}.logo svg{width:100%;height:100%;display:block}
+
+.wm{flex:1;margin:0!important;padding:0!important;font:700 31px/.95 Outfit,Inter,system-ui,sans-serif!important;letter-spacing:-.02em!important;color:#fff!important}
+.wm::before,.wm::after{display:none!important}
+.cbtn{position:relative;width:46px;height:46px;flex:none;border-radius:50%;background:#fff;color:var(--navy);border:0;display:grid;place-items:center;box-shadow:0 6px 18px rgba(4,20,70,.25);cursor:pointer}
+.cbtn svg{width:22px;height:22px}
+.cbtn:active{transform:scale(.95)}
+.bdot{position:absolute;top:9px;right:10px;width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 2px #fff}
+.tagc{position:relative;z-index:2;margin:14px 0 18px;font:700 10.5px/1 Inter,sans-serif;letter-spacing:.2em;white-space:nowrap;text-transform:uppercase;color:#fff;opacity:.95}
+.brand .tabs{position:relative;z-index:1;margin:0!important;background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:999px!important;padding:4px!important;box-shadow:none!important}
+.brand .tabs button{color:#fff!important;font-weight:600!important;font-size:15px!important;min-height:42px!important;border-radius:999px!important;background:none!important;box-shadow:none!important}
+.brand .tabs button[aria-pressed=true]{background:#fff!important;color:var(--navy)!important;box-shadow:0 4px 12px rgba(4,20,70,.18)!important}
+.sheet0{position:relative;z-index:2;margin-top:-30px;background:var(--bg);border-radius:28px 28px 0 0;padding:18px 0 110px;min-height:60vh}
+@media(min-width:900px){.sheet0{padding-bottom:24px}}
+/* filters */
+.tf{display:flex!important;gap:8px!important;background:none!important;border:0!important;box-shadow:none!important;padding:0 16px!important;margin:0 0 16px!important;overflow-x:auto;scrollbar-width:none}
+.tf::-webkit-scrollbar{display:none}
+.tf button{flex:none!important;min-height:38px!important;padding:0 16px!important;border-radius:999px!important;border:1.5px solid light-dark(#d5dae6,#333a4d)!important;background:transparent!important;color:var(--ink)!important;font:500 15px Inter,sans-serif!important;box-shadow:none!important}
+.tf button[aria-pressed=true]{background:var(--lime)!important;border-color:var(--lime)!important;color:var(--navy)!important;font-weight:700!important}
+/* featured story */
+.feat{display:block;position:relative;overflow:hidden;width:calc(100% - 32px);margin:0 16px 24px;padding:22px 22px 20px;min-height:200px;border:0;border-radius:24px;text-align:left;color:#fff;background:linear-gradient(140deg,#0b2b8f 0%,#1546d8 70%,#1d5cff 100%);box-shadow:0 14px 30px rgba(10,40,140,.28);cursor:pointer}
+.feat::after{content:"";position:absolute;right:-40px;bottom:30px;width:200px;height:44px;background:var(--lime);transform:rotate(-40deg);border-radius:30px;opacity:.9}
+.fball{position:absolute;right:-26px;top:-18px;width:150px;height:150px;opacity:.95;z-index:0}
+.fball svg{width:100%;height:100%}
+.ftags{position:relative;z-index:1;display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:14px}.frk{font:800 34px/1 Inter,sans-serif;letter-spacing:-.04em;color:#fff;padding-right:12px;margin-right:6px;border-right:1.5px solid rgba(255,255,255,.35);font-variant-numeric:tabular-nums}
+.feat .tt{background:rgba(255,255,255,.92)!important;color:var(--brand)!important;font:700 11px Inter,sans-serif!important;letter-spacing:.04em;padding:4px 9px!important;border-radius:999px!important}
+.feat .tt.wta{color:#d6246e!important}.feat .tt.tstory{background:var(--lime)!important;color:var(--navy)!important}
+.fh2{position:relative;z-index:1;display:block;max-width:78%;font:800 24px/1.12 Inter,sans-serif;letter-spacing:-.02em}
+.fsrc{position:relative;z-index:1;display:block;margin-top:14px;font:500 13px Inter,sans-serif;opacity:.85}
+/* list */
+.brand .tabs,#add,.bnav,#tournbox,#mine,#bulkbox{display:none!important}
+.rvb{display:flex;align-items:center;gap:12px;margin:0 16px 16px;padding:14px 16px;border-radius:18px;background:var(--card);border:1.5px dashed light-dark(#c9d3ea,#34405c)}
+.rvb.due{border-style:solid;border-color:var(--brand);background:light-dark(#eef3ff,#16213d)}
+.rvb>div{flex:1;display:grid;gap:3px}.rvb b{font:700 15px Inter,sans-serif;color:var(--ink);display:flex;align-items:center;gap:8px}.rvb span{font-size:13px;color:var(--mute)}
+.rvsp{width:14px;height:14px;border-radius:50%;border:2px solid var(--brand);border-right-color:transparent;animation:spin 1s linear infinite;display:inline-block}@keyframes spin{to{transform:rotate(360deg)}}
+.rvbtn,.rvpub{border:0;border-radius:999px;background:var(--brand);color:#fff;font:700 14px Inter,sans-serif;padding:10px 18px;cursor:pointer;min-height:40px}
+.rvsec{border:1.5px solid light-dark(#d5dcea,#34405c);border-radius:999px;background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;padding:10px 18px;cursor:pointer;min-height:40px}
+.rvpub:disabled,.rvsec:disabled{opacity:.45;cursor:default}
+.rvh{display:flex;gap:12px;align-items:flex-start;margin:4px 16px 14px}.rvh h2{font:800 22px/1.15 Inter,sans-serif;letter-spacing:-.02em;margin:2px 0 4px}.rvh p{font-size:13px;color:var(--mute);margin:0}
+.rvx{flex:none;width:40px;height:40px;border-radius:50%;border:0;background:var(--card);display:grid;place-items:center;cursor:pointer;color:var(--ink);box-shadow:0 2px 8px rgba(10,30,80,.08)}.rvx .ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.rvl{list-style:none;margin:0 16px;padding:0;display:grid;gap:10px}
+.rvr{display:grid;grid-template-columns:24px 26px minmax(0,1fr);gap:10px;align-items:start;padding:14px;border-radius:16px;background:var(--card);border:1.5px solid transparent;cursor:pointer;opacity:.62}
+.rvr.on{opacity:1;border-color:var(--brand)}
+.rvr input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--brand)}
+.rvn{font:800 18px/1.2 Inter,sans-serif;color:var(--mute);text-align:center}
+.rvc{display:grid;gap:6px;min-width:0}.rvt{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.rvt b{font:700 15px Inter,sans-serif}.rvt .ty{margin-left:auto;font-size:12px;color:var(--mute)}
+.rvc .fx{font-size:15px;line-height:1.4}
+.rvbar{position:sticky;bottom:12px;display:flex;justify-content:flex-end;gap:10px;margin:16px;padding:10px;border-radius:999px;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);box-shadow:0 6px 24px rgba(10,30,80,.14)}
+.dnav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 20px 14px}.dnav button{width:40px;height:40px;border-radius:50%;border:0;background:var(--card);box-shadow:0 2px 8px rgba(10,30,80,.08);display:grid;place-items:center;cursor:pointer;color:var(--ink)}.dnav button:disabled{opacity:.3;cursor:default;box-shadow:none}.dnav .ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.dlab{font:600 15px Inter,sans-serif;color:var(--ink)}
+.thd{display:flex;align-items:center;justify-content:space-between;margin:0 20px 10px}
+.thd .gh{margin:0!important;font:800 20px Inter,sans-serif!important;letter-spacing:-.02em!important;color:var(--ink)!important;display:flex;align-items:center;gap:10px}
+.gi{width:36px;height:36px;border-radius:12px;background:var(--lime);color:var(--navy);display:grid;place-items:center}
+.gi svg{width:20px;height:20px;stroke:var(--navy)}
+.seeall{border:0;background:none;color:var(--brand);font:600 15px Inter,sans-serif;min-height:44px;cursor:pointer}
+:root[data-theme=dark] .seeall{color:#7aa2ff}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .seeall{color:#7aa2ff}}
+#feedbox .grp{background:none!important;border:0!important;box-shadow:none!important;overflow:visible!important;margin:0 16px 18px!important;display:grid;gap:10px}
+#feedbox .fi{display:grid!important;grid-template-columns:52px minmax(0,1fr);background:var(--card)!important;border:1px solid light-dark(#e8ebf2,#262c3a)!important;border-radius:18px!important;padding:14px 16px 14px 0!important;box-shadow:0 4px 16px rgba(11,27,58,.05)!important;margin:0!important;animation:none!important}
+#feedbox .fi::before{display:none!important}
+#feedbox .fi>*{grid-column:2}
+#feedbox .rkn2{grid-column:1!important;grid-row:1/4;position:static!important;align-self:center;justify-self:center;width:auto!important;font:800 32px/1 Inter,sans-serif!important;color:var(--brand)!important;padding-right:12px;border-right:1.5px solid light-dark(#e3e7ef,#2a3040);height:40px;display:grid;place-items:center}
+#feedbox .fh{margin-left:12px!important;gap:8px!important}
+#feedbox .fx,#feedbox .src{margin-left:12px!important}
+#feedbox .fp{font:700 16px Inter,sans-serif!important;color:var(--ink)!important}
+.fhd{display:block;margin-top:6px;font:700 17px/1.25 Inter,sans-serif;letter-spacing:-.015em;color:var(--ink)}.rvc .fhd{font-size:16px}#feedbox .fhd{margin-left:12px}.fmeta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:8px 0 0 12px}#feedbox .fmeta .src{margin:0!important;flex:1 1 0;min-width:0}.fhh{font-size:17px;font-weight:700;text-align:left;line-height:1.25}.fl2{position:relative;z-index:1;max-width:74%;display:block;margin-top:6px;font:400 15px/1.4 Inter,sans-serif;color:rgba(255,255,255,.88)}#feedbox .fx{font:400 15px/1.4 Inter,sans-serif!important;color:var(--mute)!important;font-style:normal!important}
+#feedbox .ty{font:500 13px Inter,sans-serif!important;color:var(--mute)!important}
+#feedbox .src{font-size:12px!important;opacity:.85}
+:root[data-theme=dark] #feedbox .rkn2{color:#7aa2ff!important}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #feedbox .rkn2{color:#7aa2ff!important}}
+/* bottom nav */
+.bnav{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:15;display:grid;grid-template-columns:repeat(4,1fr);background:light-dark(rgba(255,255,255,.96),rgba(24,28,38,.96));-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-radius:28px;box-shadow:0 10px 30px rgba(11,27,58,.16);padding:8px 6px}
+.bnav button{border:0;background:none;display:grid;justify-items:center;gap:3px;padding:6px 0 8px;color:var(--mute);font:500 13px Inter,sans-serif;position:relative;cursor:pointer;min-height:52px}
+.bnav button+button::before{content:"";position:absolute;left:0;top:14px;bottom:14px;border-left:1px solid light-dark(#e6e9f0,#2c3242)}
+.bnav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bnav button[aria-current=page]{color:var(--ink);font-weight:700}
+.bnav button[aria-current=page] svg{stroke:var(--brand);fill:var(--brand)}
+.bnav button[aria-current=page]::after{content:"";position:absolute;bottom:0;left:28%;right:28%;height:4px;border-radius:4px;background:var(--lime)}
+#nav-tour[aria-current=page] svg,#nav-players[aria-current=page] svg,#nav-off[aria-current=page] svg{fill:none}
+@media(max-width:899px){body.v-card .bnav{display:none}}
+@media(min-width:900px){.bnav{position:sticky;left:auto;right:auto;margin:0 12px 12px}.rail{display:flex;flex-direction:column}.sheet0{flex:1}}
+@media (prefers-reduced-motion:reduce){.cbtn:active{transform:none}}
+#add.cbtn,#all.cbtn{background:#fff!important;color:var(--navy)!important;border:0!important;width:46px!important;height:46px!important;min-width:0!important;padding:0!important}
+.brand::after{top:18px!important;right:-120px!important;width:250px!important;height:50px!important}
+.brand .tabs{background:rgba(8,40,160,.55)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.ftags .tt{margin:0!important}
+.fball{width:118px!important;height:118px!important;right:-28px!important;top:-26px!important}
+.feat .fh2{max-width:86%}
+.tf{gap:6px!important}.tf button{padding:0 13px!important;font-size:14px!important;min-height:36px!important}
+.gi{border:0!important;box-shadow:none!important;outline:0!important}
+.thd .gh::before,.thd .gh::after{display:none!important}
+
+/* compact top 3 */
+.cmp{list-style:none;margin:0 16px 22px;padding:0;background:var(--card);border:1px solid light-dark(#e8ebf2,#262c3a);border-radius:18px;overflow:hidden;box-shadow:0 4px 16px rgba(11,27,58,.05)}
+.cmp li+li{border-top:1px solid light-dark(#eef0f5,#262c3a)}
+.crow{display:flex;align-items:center;gap:12px;width:100%;border:0;background:none;padding:12px 16px;min-height:52px;text-align:left;cursor:pointer;color:var(--ink)}
+.crow:hover{background:light-dark(#f6f8fc,#1d2230)}
+.cr{font:800 24px/1 Inter,sans-serif;color:var(--brand);width:22px;text-align:center;padding-right:12px;border-right:1.5px solid light-dark(#e3e7ef,#2a3040);box-sizing:content-box}
+.cn{flex:1;font:700 16px Inter,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cty{font:500 13px Inter,sans-serif;color:var(--mute)}
+.crow .tt{font:600 11px Inter,sans-serif!important;padding:3px 8px!important;border-radius:999px!important}
+.tt.atp{background:light-dark(#e6eeff,#1d2d5c)!important;color:light-dark(#1250f0,#8fb0ff)!important}
+.tt.wta{background:light-dark(#ffe6f0,#4a1d33)!important;color:light-dark(#d6246e,#ff8fbb)!important}
+:root[data-theme=dark] .cr{color:#7aa2ff}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .cr{color:#7aa2ff}}
+/* tournaments carousel */
+.tcar{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 16px 14px;margin-bottom:10px;scrollbar-width:none}
+.tcar::-webkit-scrollbar{display:none}
+.tcd{flex:none;width:136px;height:150px;scroll-snap-align:start;border:0;border-radius:18px;padding:14px 12px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;text-align:center;color:#fff;background:linear-gradient(160deg,var(--c1),var(--c2));box-shadow:0 8px 20px rgba(10,40,140,.22);cursor:pointer;position:relative;overflow:hidden}
+.tcd:first-child{width:160px}
+.tcd:first-child::after{content:"";position:absolute;right:-30px;bottom:-6px;width:110px;height:34px;background:var(--lime);transform:rotate(-40deg);border-radius:20px}
+.tcd .ticon{width:34px;height:34px;fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:auto;margin-top:8px}
+.tnm{font:800 17px/1.1 Inter,sans-serif;letter-spacing:-.01em;position:relative;z-index:1}
+.tdt{font:500 12px Inter,sans-serif;opacity:.9;position:relative;z-index:1}
+.tcd.sk2{background:light-dark(#e9edf5,#222838);box-shadow:none;animation:p 1s infinite alternate}
+/* tournaments list */
+.tlist{list-style:none;margin:0 16px 12px;padding:0;display:grid;gap:10px}
+.trow{display:flex;align-items:center;gap:14px;width:100%;border:1px solid light-dark(#e8ebf2,#262c3a);background:var(--card);border-radius:18px;padding:12px 14px;text-align:left;cursor:pointer;color:var(--ink);box-shadow:0 4px 16px rgba(11,27,58,.05)}
+.ttile{width:58px;height:58px;flex:none;border-radius:16px;display:grid;place-items:center;background:linear-gradient(160deg,var(--c1),var(--c2))}
+.ttile .ticon{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tx2{flex:1;display:grid;gap:2px;min-width:0}
+.tn2{font:700 16px Inter,sans-serif}
+.tm2{font:500 13px Inter,sans-serif;color:var(--mute)}
+.tl2{font:400 14px/1.35 Inter,sans-serif;color:var(--ink);opacity:.85}
+.chev2{font-size:22px;color:var(--mute)}
+/* tournament page */
+.gi{border-radius:50%!important}.gi .ic,.gi svg{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;width:20px!important;height:20px!important;stroke:var(--navy)!important;fill:none!important}
+.thero{position:relative;overflow:hidden;margin:0 16px 22px;padding:24px 22px;border-radius:26px;color:#fff;background:linear-gradient(150deg,var(--c1),var(--c2));box-shadow:0 14px 30px rgba(10,40,140,.25)}
+.thero::after{content:"";position:absolute;right:-50px;bottom:24px;width:200px;height:44px;background:var(--lime);transform:rotate(-40deg);border-radius:30px;opacity:.9}
+.thero .ticon.big{position:absolute;right:18px;top:18px;width:64px;height:64px;fill:none;stroke:rgba(255,255,255,.85);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.tt2{display:inline-block;background:rgba(255,255,255,.92);color:var(--brand);font:700 11px Inter,sans-serif;letter-spacing:.04em;padding:4px 10px;border-radius:999px;position:relative;z-index:1}
+.thero h2{position:relative;z-index:1;margin:12px 0 6px;font:800 30px/1.05 Inter,sans-serif;letter-spacing:-.03em;max-width:80%;color:#fff}
+.tmeta{position:relative;z-index:1;font:700 16px Inter,sans-serif}
+.tmeta2{position:relative;z-index:1;font:500 14px Inter,sans-serif;opacity:.85;margin-top:2px}
+.tline{position:relative;z-index:1;margin:14px 0 0;font:500 16px/1.4 Inter,sans-serif;max-width:85%}
+.tstat{position:relative;z-index:1;margin-top:12px;font:600 13px Inter,sans-serif;color:var(--lime)}
+
+:root{--bg:var(--base)}
+.sheet0{background:var(--base)!important}
+.fst.ld{display:flex;align-items:center;gap:10px;margin:0 20px 14px;font:500 14px Inter,sans-serif;color:var(--mute)}
+.fst.ld i{width:10px;height:10px;border-radius:50%;background:var(--lime);flex:none;animation:p .8s infinite alternate}
+.feat.skf{cursor:default;display:flex;flex-direction:column;gap:8px}
+.feat.skf .sk{display:block;background:rgba(255,255,255,.22)!important;border-radius:8px;margin:0}
+.emp{margin:10px 16px;padding:32px 22px 22px;background:var(--card);border-radius:24px;text-align:center;box-shadow:0 4px 16px rgba(11,27,58,.06)}
+.eball{display:block;width:64px;height:64px;margin:0 auto 14px}.eball svg{width:100%;height:100%}
+.emp h3{margin:0 0 6px;font:800 22px Inter,sans-serif;letter-spacing:-.02em;color:var(--ink)}
+.emp p{margin:0 0 18px;color:var(--mute);font:400 15px/1.45 Inter,sans-serif}
+.emp .go{width:100%;margin:0}
+.lnk{border:0;background:none;color:var(--brand);font:600 14px Inter,sans-serif;min-height:44px;margin-top:6px;cursor:pointer}
+
+#feedbox .tb,#tournbox .tb{border:0!important;background:none!important;color:var(--brand)!important;font:600 14px Inter,sans-serif!important;cursor:pointer;padding:0!important;min-height:32px}
+#feedbox .fst,#tournbox .fst{margin-left:20px;margin-right:20px}
+
+.wmimg{display:block;width:230px;max-width:100%;height:auto}
+.brow{align-items:center!important}
+.brow .wm{line-height:0!important}
+.tagc{margin-top:10px!important}
+</style>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const SEED={
+atp:["Jannik Sinner","Carlos Alcaraz","Alexander Zverev","Novak Djokovic","Taylor Fritz","Jack Draper","Ben Shelton","Alex de Minaur","Lorenzo Musetti","Holger Rune","Daniil Medvedev","Casper Ruud","Tommy Paul","Andrey Rublev","Frances Tiafoe","Jakub Mensik","Arthur Fils","Joao Fonseca","Karen Khachanov","Grigor Dimitrov","Stefanos Tsitsipas","Felix Auger-Aliassime","Alexander Bublik","Francisco Cerundolo","Ugo Humbert","Jiri Lehecka","Sebastian Korda","Alejandro Davidovich Fokina","Flavio Cobolli","Learner Tien"],
+wta:["Aryna Sabalenka","Iga Swiatek","Coco Gauff","Jessica Pegula","Mirra Andreeva","Elena Rybakina","Madison Keys","Jasmine Paolini","Qinwen Zheng","Amanda Anisimova","Emma Navarro","Paula Badosa","Elina Svitolina","Karolina Muchova","Daria Kasatkina","Diana Shnaider","Clara Tauson","Ekaterina Alexandrova","Jelena Ostapenko","Liudmila Samsonova","Beatriz Haddad Maia","Belinda Bencic","Marta Kostyuk","Leylah Fernandez","Victoria Mboko","Barbora Krejcikova","Donna Vekic","Emma Raducanu","Naomi Osaka","Linda Noskova"]};
+
+const RISE_SEED=[{name:'Guto Miguel',tour:'atp'},{name:'Cruz Hewitt',tour:'atp'}];
+let favs=LS.get('co-favs',null);
+if(!favs){favs=LS.get('tb-favs',[]).map(n=>({name:n,tour:SEED.wta.includes(n)?'wta':'atp'}));LS.set('co-favs',favs)}
+let ranks=LS.get('tb-ranks',{});
+let briefs=LS.get('co-briefs3',{});
+let st={view:'home',sel:null,tour:'atp',q:''};
+let sample=null,webOK=false;
+const inflight={};const queue=[];let running=0;
+const tourOf=LS.get('co-tours',{});
+let feedMine=LS.get('co-feedmine',null),mineLoading=false,mineErr='';
+let feed=LS.get('co-feed2',null),feedLoading=false,feedErr='',ranksBusy=false,db=null,bulk=null;
+const MAXRUN=3;
+const pid=n=>String(n).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'x';
+const clean=o=>JSON.parse(JSON.stringify(o));
+st.tab='feed';st.tf=LS.get('co-tf','all');if(st.tf==='mine')st.tf='all';
+
+const dayKey=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
+const nice=()=>new Date().toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const stamp=()=>new Date().toLocaleString(undefined,{weekday:'short',hour:'numeric',minute:'2-digit'});
+const fresh=n=>briefs[n]?.day===dayKey()&&briefs[n]?.a&&briefs[n]?.b;
+const favOf=n=>favs.find(f=>f.name===n);
+const rankRow=(n,t)=>(ranks[t]?.players||[]).find(p=>p.name===n);
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1800)}
+
+/* ---------- prompts ---------- */
+const REG={"dirs":[["ITWA members directory","https://itwa.org/members/"],["2026 ITWA member guide","https://itwa.org/member-directory/"],["Feedspot tennis journalist directory","https://journalists.feedspot.com/tennis_journalists/"],["Feedspot tennis news publication directory","https://news.feedspot.com/tennis_news_websites/"],["ATP official news","https://www.atptour.com/en/news"],["WTA official news","https://www.wtatennis.com/news"],["International Tennis Federation","https://www.itftennis.com/"],["ATP player directory","https://www.atptour.com/en/players"],["WTA player directory","https://www.wtatennis.com/players"],["ATP rankings","https://www.atptour.com/en/rankings/singles"],["WTA rankings","https://www.wtatennis.com/rankings/singles"],["ATP tournament calendar","https://www.atptour.com/en/tournaments"],["WTA tournament calendar","https://www.wtatennis.com/tournaments"],["ATP coaches directory","https://www.atptour.com/en/players/coaches"],["WTA coaches directory","https://www.wtatennis.com/coaches"]],"jour":[["Christopher Clarey","https://christopherclarey.substack.com/",1,""],["Ben Rothenberg","https://www.benrothenberg.com/",1,""],["Jon Wertheim","https://www.si.com/author/jon-wertheim",1,""],["Tumaini Carayol","https://www.theguardian.com/profile/tumaini-carayol",1,""],["Simon Cambers","https://simoncambers.substack.com/",1,""],["Reem Abulleil","https://www.thenationalnews.com/topics/Author/reem-abulleil/",1,""],["José Morgado","https://x.com/josemorgado",1,""],["David Law","https://www.davidlawtennis.net/",1,""],["Catherine Whitaker","https://www.catherinewhitaker.com/",1,""],["Matt Roberts","https://x.com/matttennisalice",1,""],["Simon Briggs","https://muckrack.com/simonrbriggs",1,""],["Charlie Eccleshare","https://muckrack.com/charlie-eccleshare",1,""],["Matthew Futterman","https://www.mattfutterman.com/",1,""],["Stuart Fraser","https://www.stuart-fraser.co.uk/",1,""],["James Gray","https://x.com/jamesgraysport",1,""],["David Kane","https://muckrack.com/david-kane-5",1,""],["Steve Tignor","https://muckrack.com/steve-tignor",1,""],["Peter Bodo","https://www.penguinrandomhouse.com/authors/81209/peter-bodo/",1,""],["Matt Cronin","https://x.com/TennisReporters",1,""],["Eleanor Crooks","https://www.independent.co.uk/author/eleanor-crook",1,""],["Sasa Ozmo","https://rg.org/authors/sasa-ozmo",1,""],["Carole Bouchard","https://tennissweetspot.substack.com/",1,""],["Quentin Moynet","https://www.hugopublishing.fr/auteur/quentin-moynet/",1,""],["Ubaldo Scanagatta","https://www.ubitennis.net/author/ubitennis/",1,""],["Courtney Walsh","https://www.foxsports.com.au/en-AU/news/authors/courtney-walsh/10890",1,""],["Paul Newman","",2,"ITWA / British tennis journalism; verify profile"],["Alix Ramsay","https://itwa.org/board/",2,""],["Chris Bowers","https://chrisbowers.org/tennis/",2,""],["Kamakshi Tandon","",2,"Tennis.com; verify profile"],["Prajwal Hegde","",2,"Times of India; Hachette author directory"],["Sebastián Fest","https://www.claytenis.com/about-us/",2,""],["Sebastián Varela","https://www.claytenis.com/en/author/sebavarela/",2,""],["Owen Lewis","https://www.world.tennis/en/news-and-media/articles/owen-lewis-wins-2026-tom-perrotta-prize/",2,""],["Vanni Gibertini","",2,"Ubitennis; ITWA"],["Ravi Ubha","https://muckrack.com/ravi-ubha",2,""],["Sandra Harwitt","https://muckrack.com/sandra-harwitt",2,""],["D'Arcy Maine","https://muckrack.com/darcy-maine",2,""],["Tom Hamilton","",2,"ESPN; professional profile"],["Joel Drucker","https://joeldrucker.com/about/",2,""],["Bill Simons","https://www.insidetennis.com/",2,""],["Richard Evans","https://www.bookpublishing.co.uk/richardevans",2,""],["Barry Flatman","",2,"ITWA; British tennis journalism"],["Molly McElwee","https://www.mollymcelwee.com/",2,""],["Russell Fuller","https://mpce.com/talent/russ-fuller/",2,""],["Jonathan Jurejko","",2,"BBC Sport"],["Katie Falkingham","https://muckrack.com/katie-falkingham",2,""],["Yasmin Syed","",2,"Bournemouth University alumni profile; Daily Express"],["George Bellshaw","https://muckrack.com/george-bellshaw",2,""],["Kevin Palmer","https://www.tennis365.com/author/kevin-palmer",2,""],["Oli Dickson Jefford","https://www.tennis365.com/author/oli-dickson-jefford",2,""],["Alejandro Ciriza","https://elpais.com/autor/alejandro-ciriza/",3,""],["Rafael Plaza","https://www.puntodebreak.com/users/rafael-plaza",3,""],["Joan Solsona","",3,"Marca"],["Nacho Albarrán","https://as.com/autor/ignacio-albarran-marcos/",3,""],["Fernando Murciego","https://muckrack.com/fernando-murciego",3,""],["José Manuel Amorós","https://www.cuatro.com/autores/jose-manuel-amoros/",3,""],["Ignacio Encabo García","",3,"ITWA member guide"],["Romain Lefebvre","",3,"L'Équipe"],["Franck Ramella","https://muckrack.com/franck-ramella",3,""],["Julien Reboullet","https://muckrack.com/julien-reboullet",3,""],["Bertrand Lagacherie","https://www.lequipe.fr/Bertrand-lagacherie/",3,""],["David Loriot","",3,"L'Équipe"],["Lucile Alard","https://www.lequipe.fr/Lucile-alard/",3,""],["Sophie Dorgan","",3,"ITWA member guide"],["Eric Salliot","https://muckrack.com/eric-salliot",3,""],["Damien Gaudissart","https://muckrack.com/damien-gaudissart",3,""],["Isabelle Musy","https://muckrack.com/isabelle-musy",3,""],["Simon Graf","",3,"Tages-Anzeiger"],["Marco Keller","https://marcokeller.ch/",3,""],["Jannik Schneider","https://sport24-fieber.de/ueber-jannik-schneider-sportjournalist/",3,""],["Andrej Antic","https://www.tennismagazin.de/redaktion/",3,""],["Riccardo Crivelli","",3,"La Gazzetta dello Sport"],["Stefano Semeraro","https://www.feltrinellieditore.it/autori/semerarostefano/",3,""],["Luigi Ansaloni","https://www.lasicilia.it/autore/luigi-ansaloni-1247/",3,""],["Daniele Azzolini","",3,"Italian tennis journalism"],["Darren Walton","",4,"Australian Associated Press"],["Marc McGowan","",4,"The Age / Sydney Morning Herald"],["Linda Pearce","https://www.thefirstserve.com.au/our-team",4,""],["Leo Schlink","",4,"Australian tennis journalism"],["Emma Greenwood","https://muckrack.com/emma-greenwood-2",4,""],["Vivienne Christie","https://muckrack.com/viv_christie",4,""],["Matt Trollope","https://muckrack.com/matt-trollope",4,""],["Leigh Rogers","https://www.upstart.net.au/leigh-rogers-working-journalist-profile/",4,""],["Darren Parkin","https://www.thefirstserve.com.au/",4,""],["Tadahiro Yoshimatsu","",4,"ITWA member guide"],["Wataru Tsukagoshi","https://itwa.org/members/tsukagoshi-wataru/",4,""],["N. Sudarshan","",4,"The Hindu"],["Shahida Jacobs","https://www.tennis365.com/author/shahidaj",4,""],["Ricky Dimon","https://www.tennismajors.com/author/ridimon",4,""],["Victoria Chiesa","",4,"US Open / USTA"],["Courtney Nguyen","https://forty-deuce.ghost.io/",4,""],["Greg Garber","https://www.wtatennis.com/authors/4447274/greg-garber",4,""],["Stephanie Livaudais","https://muckrack.com/stephanie-livaudais",4,""],["Blair Henley","https://www.blairhenley.com/",4,""],["Gill Gross","https://www.youtube.com/channel/UCvERpLl9dXH09fuNdbyiLQQ",4,""],["Amy Lundy Dahl","",4,"Tennis Connected"],["Crina Mustafa","https://www.theslicetennis.com/the-slice-team",4,""],["Stephen Boughton","https://www.theslicetennis.com/",4,""],["Bastien Fachan","",4,"Hugo Publishing; digital tennis media"],["Juan José Vallejo","",4,"Medium; independent tennis analysis"]],"pubs":[["Reuters","https://www.reuters.com/sports/tennis/"],["Associated Press","https://apnews.com/hub/tennis"],["BBC Sport","https://www.bbc.com/sport/tennis"],["The Guardian","https://www.theguardian.com/sport/tennis"],["The Athletic","https://www.nytimes.com/athletic/tennis/"],["ESPN","https://www.espn.com/tennis/"],["Sports Illustrated","https://www.si.com/tennis"],["Tennis.com","https://www.tennis.com/"],["Tennis Channel","https://www.tennischannel.com/"],["Tennis Majors","https://www.tennismajors.com/"],["Tennis365","https://www.tennis365.com/"],["Ubitennis","https://www.ubitennis.net/"],["Punto de Break","https://www.puntodebreak.com/"],["CLAY Tennis","https://www.claytenis.com/"],["Bola Amarela","https://bolamarela.pt/"],["Inside Tennis","https://www.insidetennis.com/"],["Tennis Australia","https://www.tennis.com.au/"],["The First Serve","https://www.thefirstserve.com.au/"],["Sydney Morning Herald","https://www.smh.com.au/sport/tennis"],["Fox Sports Australia","https://www.foxsports.com.au/tennis"],["Australian Associated Press","https://www.aap.com.au/"],["L'Équipe","https://www.lequipe.fr/"],["RMC Sport","https://rmcsport.bfmtv.com/tennis/"],["Marca","https://www.marca.com/"],["AS","https://as.com/"],["El País","https://elpais.com/deportes/tenis/"],["La Gazzetta dello Sport","https://www.gazzetta.it/"],["Il Tennis Italiano","https://www.tennisitaliano.it/"],["Tennis Magazin","https://www.tennismagazin.de/"],["Tages-Anzeiger","https://www.tagesanzeiger.ch/"],["Sport Klub","https://sportklub.com/"],["The National","https://www.thenationalnews.com/sport/tennis/"],["Times of India","https://timesofindia.indiatimes.com/sports/tennis"],["The Hindu","https://www.thehindu.com/sport/"],["The Telegraph","https://www.telegraph.co.uk/tennis/"],["The Times","https://www.thetimes.com/sport/tennis"],["The i Paper","https://inews.co.uk/"],["The Independent","https://www.independent.co.uk/sport/tennis"],["USA Today","https://www.usatoday.com/sports/"],["Sporting News","https://www.sportingnews.com/us/tennis/news"]],"events":[["Australian Open","https://ausopen.com/"],["Roland Garros","https://www.rolandgarros.com/"],["Wimbledon","https://www.wimbledon.com/"],["US Open","https://www.usopen.org/"],["Indian Wells","https://bnpparibasopen.com/"],["Miami Open","https://www.miamiopen.com/"],["Monte-Carlo Masters","https://montecarlotennismasters.com/"],["Madrid Open","https://mutuamadridopen.com/"],["Italian Open","https://www.internazionalibnlditalia.com/"],["National Bank Open","https://nationalbankopen.com/"],["Cincinnati Open","https://cincinnatiopen.com/"],["Shanghai Masters","https://en.rolexshanghaimasters.com/"],["Paris Masters","https://www.atptour.com/en/tournaments/atp-masters-1000-paris/352/overview"],["United Cup","https://www.unitedcup.com/"],["Davis Cup","https://www.daviscup.com/"],["Billie Jean King Cup","https://www.billiejeankingcup.com/"],["Laver Cup","https://lavercup.com/"],["ATP Finals","https://www.atptour.com/en/tournaments/nitto-atp-finals/605/overview"],["WTA Finals","https://www.wtatennis.com/tournaments/wta-finals/"],["Next Gen ATP Finals","https://www.nextgenatpfinals.com/"],["Brisbane International","https://www.brisbaneinternational.com.au/"],["Adelaide International","https://adelaideinternational.com.au/"],["ASB Classic Auckland","https://www.asbclassic.co.nz/"],["Hobart International","https://www.tennis.com.au/hobart-international/"],["Kooyong Classic","https://www.kooyongclassic.com.au/"],["Hong Kong Tennis Open","https://www.hktennisopen.hk/"],["Qatar Open Doha","https://www.atptour.com/en/tournaments/doha/451/overview"],["Dubai Duty Free Tennis Championships","https://dubaidutyfreetennischampionships.com/"],["Rotterdam Open","https://www.abnamro-open.nl/"],["Dallas Open","https://www.atptour.com/en/tournaments/nexo-dallas-open/424/overview"],["Delray Beach Open","https://www.delraybeachopen.com/"],["Rio Open","https://www.rioopen.com/"],["Argentina Open",""],["Chile Open","https://www.atptour.com/en/tournaments/vina-del-mar/8996/overview"],["Mexican Open Acapulco","https://abiertomexicanodetenis.com/"],["Mérida Open","https://www.wtatennis.com/tournaments/2085/m-rida-open/2026/"],["ATX Open Austin","https://atxopen.com/"],["Charleston Open","https://www.creditonecharlestonopen.com/"],["Rouen Open","https://www.openrouen.fr/"],["Stuttgart Porsche Tennis Grand Prix",""],["Munich BMW Open","https://www.bmwopen.de/"],["Barcelona Open","https://www.atptour.com/en/tournaments/barcelona-open-banc-sabadell/425/overview"],["Swiss Indoors Basel","https://www.swissindoorsbasel.ch/"],["Geneva Open","https://www.atptour.com/en/tournaments/geneva/322/overview"],["Hamburg Open","https://www.atptour.com/en/tournaments/hamburgo/414/overview"],["Internationaux de Strasbourg","https://internationaux-strasbourg.fr/"],["Stockholm Open","https://www.stockholmopen.se/"],["Queen's Club Championships","https://www.queensclub.co.uk/"],["Halle Open","https://www.atptour.com/en/tournaments/halle/500/overview"],["Eastbourne International","https://www.atptour.com/en/tournaments/lexus-eastbourne-open/741/overview"],["Nottingham Open","https://www.lta.org.uk/"],["Bad Homburg Open","https://www.badhomburg-open.de/"],["Berlin Tennis Open","https://www.berlintennisopen.com/"],["Mallorca Championships","https://www.mallorcachampionships.com/"],["Ningbo Open",""],["Libema Open","https://libema-open.com/"],["Nordea Open Bastad","https://www.atptour.com/en/tournaments/nordea-open/316/overview"],["Swiss Open Gstaad","https://www.atptour.com/en/tournaments/gstaad/314/overview"],["Generali Open Kitzbühel",""],["Washington DC Open","https://www.atptour.com/en/tournaments/mubadala-citi-dc-open/418/overview"],["Winston-Salem Open","https://www.winstonsalemopen.com/"],["Monterrey Open","https://www.wtatennis.com/tournaments/1039/monterrey/2027"],["Cleveland Tennis in the Land","https://www.tennisintheland.com/"],["Guadalajara Open","https://guadalajaraopen.com/"],["China Open Beijing","https://www.atptour.com/en/tournaments/beijing/747/overview"],["Japan Open Tokyo","https://www.japanopentennis.com/"],["Pan Pacific Open Tokyo",""],["Korea Open Seoul",""],["Wuhan Open","https://www.wtatennis.com/tournaments/WUHAN-open"],["Vienna Erste Bank Open","https://www.atptour.com/en/tournaments/vienna-2/337/overview"]],"atp":["Carlos Alcaraz","Jannik Sinner","Novak Djokovic","Alexander Zverev","Daniil Medvedev","Ben Shelton","Taylor Fritz","Alex de Minaur","Jack Draper","Casper Ruud","Arthur Fils","Frances Tiafoe","Tommy Paul","Lorenzo Musetti","Andrey Rublev","Félix Auger-Aliassime","Stefanos Tsitsipas","João Fonseca","Jakub Menšík","Learner Tien","Flavio Cobolli","Karen Khachanov","Alexander Bublik","Tallon Griekspoor","Jiří Lehečka","Ugo Humbert","Hubert Hurkacz","Alejandro Davidovich Fokina","Francisco Cerúndolo","Matteo Berrettini","Alejandro Tabilo","Luciano Darderi","Brandon Nakashima","Alex Michelsen","Valentin Vacherot","Tomás Martín Etcheverry","Cameron Norrie","Denis Shapovalov","Sebastián Báez","Tomáš Macháč","Nuno Borges","Alexei Popyrin","Sebastian Korda","Jordan Thompson","Thanasi Kokkinakis","Nick Kyrgios","James Duckworth","Rinky Hijikata","Adam Walton","Christopher O'Connell","Dane Sweeny","Tristan Schoolkate","Botic van de Zandschulp","Matteo Arnaldi","Jan-Lennard Struff","Zizou Bergs","Luca Van Assche","Alexander Blockx","Arthur Rinderknech","Mariano Navone","Quentin Halys","Adrian Mannarino","Jacob Fearnley","Arthur Fery","Ignacio Buse","Rafael Jódar","Daniel Mérida","Thiago Agustín Tirante","Arthur Géa","Jaime Faria","Raphaël Collignon","Juan Manuel Cerúndolo","Mattia Bellucci","Fábián Marozsán","Miomir Kecmanović","Camilo Ugo Carabelli","Yannick Hanfmann","Ethan Quinn","Vít Kopřiva","Facundo Díaz Acosta","Jaume Munar","Martín Landaluce","Roman Safiullin","Térence Atmane","Pablo Carreño Busta","Zachary Svajda","Hamad Medjedovic","Coleman Wong","Dino Prižmić","Marin Čilić"],"wta":["Coco Gauff","Iga Świątek","Aryna Sabalenka","Elena Rybakina","Mirra Andreeva","Jessica Pegula","Naomi Osaka","Madison Keys","Amanda Anisimova","Emma Raducanu","Elina Svitolina","Linda Nosková","Karolína Muchová","Marta Kostyuk","Diana Shnaider","Jasmine Paolini","Zheng Qinwen","Leylah Fernandez","Belinda Bencic","Victoria Mboko","Alexandra Eala","Iva Jovic","Elise Mertens","Maja Chwalińska","Sorana Cîrstea","Marie Bouzková","Jelena Ostapenko","Anna Kalinskaya","Emma Navarro","Anastasia Potapova","Maria Sakkari","Nikola Bartůňková","Ekaterina Alexandrova","Ann Li","Sara Bejlek","Diane Parry","Peyton Stearns","Talia Gibson","Wang Xinyu","Donna Vekić","Liudmila Samsonova","Ashlyn Krueger","Daria Snigur","Magda Linette","Hailey Baptiste","Kateřina Siniaková","Kimberly Birrell","Cristina Bucșa","Barbora Krejčíková","Katie Boulter","Magdalena Fręch","Sonay Kartal","Karolína Plíšková","Lilli Tagger","Yuliia Starodubtseva","Paula Badosa","Clara Tauson","Alycia Parks","Kamilla Rakhimova","Janice Tjen","Zeynep Sönmez","Yulia Putintseva","Lanlana Tararudee","Catherine McNally","Tatjana Maria","Anhelina Kalinina","Claire Liu","Elena-Gabriela Ruse","Camila Osorio","Maria Timofeeva","Elisabetta Cocciaretto","Daria Kasatkina","Anna Bondár","Mayar Sherif","Bianca Andreescu","Alina Korneeva","Oleksandra Oliynykova","Mananchaya Sawangkaew","Katie Volynets","Jaqueline Cristian","Wang Xiyu","Antonia Ružić","Tereza Valentová","Harriet Dart","Maya Joint","Taylor Townsend","Taylah Preston","Sloane Stephens","Ajla Tomljanović","McCartney Kessler"],"coaches":[["Darren Cahill","https://www.atptour.com/en/players/coaches/cahill-darren"],["Simone Vagnozzi","https://www.atptour.com/en/players/coaches/vagnozzi-simone"],["Juan Carlos Ferrero","https://www.atptour.com/en/players/coaches/ferrero-juan-carlos"],["Patrick Mouratoglou","https://www.atptour.com/en/players/coaches/mouratoglou-patrick/"],["Brad Gilbert",""],["Paul Annacone","https://www.atptour.com/en/players/coaches/annacone-paul"],["Brad Stine","https://www.atptour.com/en/players/coaches/stine-brad"],["Gilles Cervara","https://www.atptour.com/en/players/coaches/cervara-gilles"],["Jamie Delgado","https://www.atptour.com/en/players/coaches/delgado-jamie"],["Lleyton Hewitt",""],["Conchita Martínez","https://www.wtatennis.com/coaches/1633388/conchita-martinez/bio"],["Wim Fissette","https://www.wimfissette.com/"],["Sascha Bajin","https://www.wowsportsinc.com/bio-sasha-bajin/"],["Rennae Stubbs","https://rennaestubbs.com/"],["Thomas Högstedt","https://www.wtatennis.com/coaches/4498590/thomas-hogstedt/bio"],["Sandra Zaniewska","https://www.wtatennis.com/coaches/1661027/sandra-zaniewska/bio"],["Nicole Pratt","https://www.wtatennis.com/coaches/1633437/nicole-pratt/bio"],["Judy Murray",""],["Anton Dubrov","https://www.wtatennis.com/coaches/3610139/anton-dubrov"],["David Witt",""]],"pods":[["The Tennis Podcast","https://www.thetennispodcast.net/"],["Served with Andy Roddick","https://www.youtube.com/channel/UC0k_--YLuTNuDvq1Dw4zHmw"],["The Body Serve","https://thebodyserve.podbean.com/"],["No Challenges Remaining","https://nochallengesremaining.podbean.com/"],["Tennis Unfiltered","https://podcasts.apple.com/au/podcast/tennis-unfiltered/id1436005289"],["The Rennae Stubbs Tennis Podcast","https://podcasts.apple.com/au/podcast/the-rennae-stubbs-tennis-podcast/id1393881115"],["Gill Gross / Monday Match Analysis","https://www.youtube.com/channel/UCvERpLl9dXH09fuNdbyiLQQ"],["The Players Box","https://www.youtube.com/channel/UCumZfRUQl8r9bwyPG_z1UsA"],["Best of Three","https://bestofthreepodcast.substack.com/"],["Tennis IQ Podcast","https://podcasts.apple.com/au/podcast/tennis-iq-podcast/id1525514686"],["The Slice Tennis","https://www.theslicetennis.com/"],["Match Point Canada","https://www.youtube.com/channel/UCjVE7cGugs1Jvjq-9z5s2ZA"],["Tennis Files Podcast","https://tennisfiles.com/tennis-files-podcast/"],["Tennis Abstract / Jeff Sackmann","https://www.tennisabstract.com/blog/"],["The Tennis Tribe","https://thetennistribe.com/podcast/"],["The Tennis Letter","https://thetennisletter.substack.com/"],["Tennis Weekly","https://shows.acast.com/tennisweeklypod/"],["Tennis Channel Inside-In","https://www.flow.page/tcinsidein"],["The Craig Shapiro Tennis Podcast","https://shaptennispod.com/"],["Control the Controllables","https://www.controlthecontrollables.co.uk/"],["The Changeover","https://www.youtube.com/channel/UC9Wy8IX9o0rGjZOQTeVsRZA"],["Baseline Intelligence","https://podcasts.apple.com/au/podcast/baseline-intelligence-with-jonathan-stokke/id1602516705"],["Tennis with an Accent","https://podcasts.apple.com/au/podcast/tennis-with-an-accent/id1184382902"],["Tennisnerd","https://www.tennisnerd.net/"],["Essential Tennis","https://www.youtube.com/channel/UCeCmnibUIaXUI1WEbUO7lVw"],["Tennis Connected","https://tennisconnected.com/podcast/"],["The Tennis Mentor","https://www.thetennismentor.co.uk/"],["Tennis Now","https://tennisnow.com/"],["Off Court with Greg Rusedski","https://www.linkedin.com/company/off-court-with-greg"],["Tales from Tennis",""]]};
+const doy=(()=>{const d=new Date();return Math.floor((d-new Date(d.getFullYear(),0,0))/864e5)})();
+const rot=(a,n,off=0)=>{if(a.length<=n)return a;const st=((doy+off)*n)%a.length;return [...a,...a].slice(st,st+n)};
+const J1=REG.jour.filter(j=>j[2]===1).map(j=>j[0]);
+const JR=rot(REG.jour.filter(j=>j[2]>1),25).map(j=>j[0]+(j[3]&&!/verify|profile|ITWA|journalism|directory|guide|alumni/i.test(j[3])?' ('+j[3].split(';')[0]+')':''));
+const PODS=[...REG.pods.slice(0,10),...rot(REG.pods.slice(10),5,3)].map(p=>p[0]);
+const ACTIVE=J1.length+JR.length+REG.pubs.length+PODS.length+8;
+const SRC=`go as close to the original source as possible, and search these first. Official: ATP Tour news, WTA news, ITF and World Tennis, the four Grand Slams, the tournament's own site and media centre, and the official or verified accounts of players and coaches (Instagram, X, YouTube, Bluesky). Leading journalists: ${J1.join(', ')}. Also today: ${JR.join(', ')}. Publications: ${REG.pubs.map(p=>p[0]).join(', ')}. Podcasts and shows, for what players, coaches or hosts said on air: ${PODS.join(', ')}. When a story is being repeated, find and credit whoever reported it first, put that outlet, reporter or account in "source" and link the original in "url". Mark "kind": official (player, team, tour or tournament statement), original (first reporting by a journalist or outlet), secondary (repeating someone else's report), opinion (column, podcast or pundit view), rumour (unconfirmed). Phrase rumours as reported; never state them as fact. No tabloids, gossip sites, fan accounts or anonymous posts. Skip routine social posts (holiday, Christmas, vacation, birthday or throwback photos) unless they contain real news. Skip players under 16, and never single out anyone under 18 for anything but their tennis. Never invent URLs: leave "url" empty if you don't have the real link.`;
+const STYLE=`Writing: as few words as possible. Present tense, active voice, digits for numbers. No hedges, no clichés, no adjectives without a fact. Start with the noun or verb.
+Use only facts you found. Use null or an empty array rather than guess.`;
+function promptA(n,t){return `You write a pre-match card for tennis fans. Today is ${nice()}. Player: ${n} (${t.toUpperCase()} singles).
+Search ATP/WTA sites, Tennis Abstract, tournament sites and major tennis outlets.
+- "headline": the single most interesting thing about this player right now, on or off court, from the last 14 days if possible, 12 words max.
+- "watch": 3 items, 8 words max each.
+- "plan": 2 items, 10 words max each. Each names a shot, target or score situation backed by a fact from this matchup. The first is the pattern that decides it. Omit rather than be generic.
+- Head-to-head: main-tour matches only.
+- "badBlood": on-the-record history between these two, 12 words max, or ''.
+- Off-season or no draw: "next" is their first event; opponent null; when null unless confirmed.
+${STYLE}
+Return only JSON:
+{"name":"","rank":{"now":number,"change4w":number (positive = up)},"season":"season W-L","form":"last 10 main-tour results newest first e.g. WWLWW",
+"headline":"",
+"watch":[],
+"next":{"opponent":"name or null","oppRank":number or null,"event":"","round":"","surface":"Hard|Clay|Grass","when":"or null","h2h":{"wins":number,"losses":number,"last":"e.g. L 6-7 4-6, Rome 2026"} or null,"plan":[],"badBlood":""} or null,
+"sources":[{"title":"","url":"https://..."}]}`}
+function promptB(n,t){return `You write the news part of a pre-match tennis card. Today is ${nice()}. Player: ${n} (${t.toUpperCase()} singles).
+- Sources: ${SRC}
+- Only items published in the last 14 days (on or after ${cutStr()}); never older.
+- "news": up to 2 items, 12 words max: coach, team (United Cup, Davis Cup, BJK Cup), doubles partner, tour (form, fines, injuries).
+- "offcourt": up to 2 items, 12 words max: relationships (incl. reported splits), style, lifestyle, charity, business, sponsors, media. Always search for it.
+- Injuries: attribute what was said ("reported wrist issue"); never your own diagnosis or recovery time.
+- "status": "confirmed" if the player, team or an official statement said it, else "reported".
+- Never mention children. No addresses or whereabouts.
+- "results": last 3 main-tour matches, newest first.
+${STYLE}
+Return only JSON:
+{"results":[{"won":true,"opponent":"","round":"e.g. SF","event":""}],
+"surface":{"name":"surface of next event","wins":number,"losses":number,"period":"e.g. 2026"},
+"news":[{"status":"confirmed|reported","head":"headline","text":"","source":"original outlet, reporter or account","url":"https://... link to the original article or post","kind":"official|original|secondary|opinion|rumour","date":"12 Dec","iso":"YYYY-MM-DD"}],
+"offcourt":[{"status":"confirmed|reported","head":"headline","text":"","source":"","date":"","iso":"YYYY-MM-DD"}],
+"sources":[{"title":"","url":"https://..."}]}`}
+/* ---------- fetching ---------- */
+function enqueue(n,force){
+  if(inflight[n]||queue.includes(n))return;
+  if(!force&&fresh(n))return;
+  queue.push(n);pump();
+}
+function pump(){
+  while(running<MAXRUN&&queue.length){const n=queue.shift();running++;run(n).finally(()=>{running--;pump()})}
+}
+async function run(n){
+  const t=tourFor(n);
+  if(!sample){inflight[n]={a:'err',b:'err',msg:'Briefs need Claude. Open this page in Claude.'};draw();return}
+  inflight[n]={a:'load',b:'load',t0:Date.now()};draw();
+  const prev=briefs[n]||{};
+  const e={...prev,tour:t};
+  const opts=webOK?{webSearch:true}:{};
+  const part=async(k,p)=>{
+    try{
+      const v=await sample.json(p,opts);
+      if(!v||typeof v!=='object')throw{message:'Empty answer'};
+      if(k==='a'&&prev.a&&prev.day!==dayKey())e.changes=diff(prev.a,v);
+      e[k]=v;inflight[n][k]='done';
+    }catch(err){
+      inflight[n][k]='err';
+      if(err?.code==='rate_limited'||err?.code==='not_granted'){queue.length=0;if(bulk){bulk.on=false;bulk.msg=err.code==='rate_limited'?'Paused: Claude usage limit reached. Resume later; finished players are kept.':'Stopped: Claude access was not granted.'}}
+      inflight[n].msg=err?.code==='not_granted'?'Claude access was not granted for this page.':err?.code==='rate_limited'?'Too many requests just now. Try again in a minute.':'Couldn\'t load part of this brief.';
+    }
+    if(inflight[n].a!=='load'&&inflight[n].b!=='load'&&inflight[n].a==='done'&&inflight[n].b==='done'){e.day=dayKey();e.when=stamp();e.ts=Date.now();e.name=n;if(db)db.doc('briefs/'+pid(n)).set(clean(e)).catch(()=>{})}
+    briefs[n]=e;saveBriefs();draw();
+  };
+  await Promise.all([part('a',promptA(n,t)),part('b',promptB(n,t))]);
+  const ok=inflight[n].a==='done'&&inflight[n].b==='done';
+  if(ok)delete inflight[n];
+  draw();
+}
+function saveBriefs(){const k=Object.keys(briefs);if(k.length>260)delete briefs[k[0]];LS.set('co-briefs3',briefs)}
+function diff(o,v){
+  const c=[];
+  const a=o?.rank?.now,b=v?.rank?.now;
+  if(a&&b&&a!==b)c.push(b<a?`Rank ▲${a-b}`:`Rank ▼${b-a}`);
+  const x=o?.next?.opponent,y=v?.next?.opponent;
+  if(y&&x!==y)c.push(x?'New next opponent':'Next opponent set');
+  return c;
+}
+
+/* ---------- home ---------- */
+function tourFor(n){return favOf(n)?.tour||tourOf[n]||(ranks.rising?.players||RISE_SEED).find(p=>p.name===n)?.tour||(SEED.wta.includes(n)||ranks.wta?.players?.some(p=>p.name===n)?'wta':'atp')}
+
+/* ---------- feed ---------- */
+const TF=[['all','All'],['atp','ATP'],['wta','WTA'],['rising','Rising']];
+const FTY={breakthrough:'Breakthrough',relationship:'Relationship',family:'Milestone',business:'Business',fashion:'Style',charity:'Charity',media:'Media',lifestyle:'Lifestyle',controversy:'Controversy',health:'Injury',coach:'Coach',team:'Team',offcourt:'Off court'};
+const feedFresh=()=>feed?.day===dayKey()&&feed?.v===4&&!!(eds[dayKey()]||cands[dayKey()])&&!feed?.partial&&(feed?.items?.length||0)>=8&&!feed?.missing?.length;
+async function runFeed(force){
+  if(feedLoading||(!force&&feedFresh()))return;
+  if(!sample){feedErr='The feed needs Claude. Open this page in Claude.';drawFeed();return}
+  feedLoading=true;feedErr='';drawFeed();
+  try{
+    const seen=priorItems();
+    const AVOID=seen.length?`\nThese stories already ran in earlier editions, so skip them unless there is genuinely new news: ${seen.slice(0,40).map(x=>x.player+': '+x.text).join(' | ')}.`:'';
+    const ANG={
+      a:'relationships (new partners, engagements, weddings, reported splits), personal milestones the player shared, fashion and style, lifestyle and hobbies, media appearances, documentaries, podcasts and social media moments',
+      b:'coaching hires and splits, business ventures and sponsorship deals, charity and foundations, awards and honours, off-court controversies and disputes, and injuries or health news as reported'};
+    const P=(t,k)=>`You write the off-court news feed of a tennis app. Today is ${nice()}.
+Search for what is trending off the court for ${t==='atp'?'men (ATP)':'women (WTA)'} singles players ranked in the current top 100, published in the last 14 days only (on or after ${cutStr()}): the stories tennis fans are talking about most. Never include anything older, even if that means fewer items.
+Focus on: ${ANG[k]}. Skip match results.
+Newest first: put stories from the last 48 hours ahead of anything older.${AVOID}
+Return up to 12 items, ranked by buzz, biggest first, one item per story, as many different players as you can. Search several times to find enough recent stories. Add "buzz": 1-100 for how widely it is being discussed.
+- Each "head" is a 4 to 7 word headline that carries the news on its own. "text" is one line of 15 to 22 words, present tense, plain, no clichés, giving the one detail that makes it matter; at most two numbers, no job titles, no first names after the headline.
+- Sources: ${SRC}
+- Injuries: attribute what was said ("reported wrist issue"); never your own diagnosis or recovery time.
+- "status": "confirmed" if the player, team or an official statement said it, else "reported".
+- Never mention children. No addresses or whereabouts.
+Use only facts you found.
+Return only JSON: {"items":[{"player":"full name","type":"relationship|family|business|fashion|charity|media|lifestyle|controversy|health|coach|team","status":"confirmed|reported","head":"headline","text":"","buzz":0,"source":"original outlet, reporter or account","url":"https://... link to the original article or post","kind":"official|original|secondary|opinion|rumour","date":"e.g. 19 Dec","iso":"YYYY-MM-DD publication date"}],"sources":[{"title":"","url":"https://..."}]}`;
+    const log=[];
+    const flog=()=>{if(db)db.doc('meta/feedlog').set(clean({at:stamp(),log})).catch(()=>{})};
+    const withT=(pr,ms)=>Promise.race([pr,new Promise((_,rej)=>setTimeout(()=>rej({message:'timed out'}),ms))]);
+    flog();
+    const parse=t=>{const a=t.indexOf('{'),b=t.lastIndexOf('}');if(a<0||b<a)throw{message:'no JSON in answer'};return JSON.parse(t.slice(a,b+1))};
+    const ask=async(p,tag)=>{let e0;for(let i=0;i<2;i++){try{
+        let v;try{v=await withT(sample.json(p,webOK?{webSearch:true}:{}),120000)}catch(e){if(e?.message==='timed out')throw e;if(e?.code==='rate_limited'||e?.code==='not_granted')throw e;const r=await sample(p+'\nReply with the JSON object only.',webOK?{webSearch:true}:{});v=parse(r.text||'')}
+        log.push({tag,try:i+1,n:(v?.items||[]).length});flog();return v;
+      }catch(e){e0=e;log.push({tag,try:i+1,err:String(e?.code||e?.message||e).slice(0,80)});flog();if(e?.message==='timed out')throw e;if(e?.code==='rate_limited'||e?.code==='not_granted')throw e}}throw e0};
+    const key=x=>(x.player+' '+String(x.text).toLowerCase().replace(/[^a-z ]/g,'').split(' ').filter(w=>w.length>3).slice(0,4).join(' '));
+    const prev=(feed?.items||[]).filter(recent);
+    const sources=[],missing=[];let lastErr=null;
+    const doTour=async t=>{
+      const got=[],seen=new Set();
+      const take=v=>{const raw=(v?.items||[]).filter(x=>x?.player&&x?.text);const old=raw.filter(x=>!recent(x)).length;if(old)log.push({tag:t,droppedOld:old});raw.filter(recent).forEach((x,i)=>{const kk=key(x);if(seen.has(kk))return;seen.add(kk);got.push({...x,tour:t,buzz:typeof x.buzz==='number'?x.buzz:50-i})});sources.push(...(v?.sources||[]))};
+      const R=await Promise.allSettled(['a','b'].map(k=>ask(P(t,k),t+k)));
+      R.forEach(r=>r.status==='fulfilled'?take(r.value):(lastErr=r.reason));
+      if(got.length<8){
+        try{take(await ask(P(t,'a')+`\nAlready have these, so find different stories: ${got.map(x=>x.player+': '+x.text).join(' | ')||'none'}.`,t+'+'))}catch(e){lastErr=e}
+      }
+      if(!got.length){missing.push(t);return prev.filter(x=>x.tour===t)}
+      return got;
+    };
+    const doRising=async()=>{
+      const got=[],names=(ranks.rising?.players||RISE_SEED).map(p=>p.name).slice(0,25).join(', ');
+      try{const v=await ask(`You write the news feed of a tennis app. Today is ${nice()}.
+Search for news about tennis's rising stars: the top ITF junior boys and girls, and players aged 21 or under ranked outside the ATP and WTA top 100. Include players such as ${names}.
+Only stories published in the last 14 days (on or after ${cutStr()}); never older. Off-court and career news: breakthroughs, wild cards, coaching and academy moves, sponsorship deals, famous family links, media moments, relationships, and on-court milestones like first titles or big wins.
+Newest first: put stories from the last 48 hours ahead of anything older.${AVOID}
+Return up to 10 items ranked by buzz. Add "buzz": 1-100.
+- Each "head" is a 4 to 7 word headline that carries the news on its own. "text" is one line of 15 to 22 words, present tense, plain, no clichés, giving the one detail that makes it matter; at most two numbers, no job titles, no first names after the headline.
+- Sources: ${SRC}
+- Many juniors are under 18: never mention relationships, family members' private lives or anything personal about a minor beyond their tennis. Never mention children.
+Use only facts you found.
+Return only JSON: {"items":[{"player":"full name","tour":"atp|wta","age":number or null,"type":"breakthrough|coach|business|media|lifestyle|team|health","status":"confirmed|reported","head":"headline","text":"","buzz":0,"source":"original outlet, reporter or account","url":"https://... link to the original article or post","kind":"official|original|secondary|opinion|rumour","date":"e.g. 19 Dec","iso":"YYYY-MM-DD"}],"sources":[{"title":"","url":"https://..."}]}`,'rising');
+        (v?.items||[]).filter(x=>x?.player&&x?.text&&recent(x)).forEach((x,i)=>got.push({...x,tour:x.tour==='wta'?'wta':'atp',rising:true,buzz:typeof x.buzz==='number'?x.buzz:40-i}));sources.push(...(v?.sources||[]));
+      }catch(e){lastErr=e}
+      if(!got.length){missing.push('rising');return prev.filter(x=>x.rising)}
+      return got;
+    };
+    const parts={};
+    const save=final=>{
+      const items=[...(parts.atp||prev.filter(x=>!x.rising&&x.tour==='atp')),...(parts.wta||prev.filter(x=>!x.rising&&x.tour==='wta')),...(parts.rising||prev.filter(x=>x.rising))];
+      if(!items.length)return false;
+      feed={v:4,day:dayKey(),when:stamp(),items:items.sort((p,q)=>q.buzz-p.buzz),sources:[...sources],missing:final?missing:[],log,partial:!final};
+      feed.ts=Date.now();LS.set('co-feed2',feed);if(db)db.doc('meta/feed2').set(clean(feed)).catch(()=>{});
+      const pool=pickTen([...items,...(cands[dayKey()]?.items||[])],seen,30);if(final||pool.length>=10)saveCands(pool);drawFeed();return true;
+    };
+    await Promise.all([doTour('atp').then(r=>{parts.atp=r;save(false)}),doTour('wta').then(r=>{parts.wta=r;save(false)}),doRising().then(r=>{parts.rising=r;save(false)})]);
+    // Name sweep: every listed player, searched by name, only articles from the last 3 days
+    const since=new Date(Date.now()-3*864e5),sinceStr=since.toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'}),sinceIso=since.toISOString().slice(0,10);
+    const chunk=(a,n)=>Array.from({length:Math.ceil(a.length/n)},(_,i)=>a.slice(i*n,i*n+n));
+    const nrm=x=>String(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+    const roster=t=>{const seen=new Set(),out=[];const top=(ranks[t]?.players||[]).map(p=>p.name).slice(0,100);for(const n of [...top,...(top.length<95?(SEED[t]||[]):[]),...REG[t]]){const k=nrm(n);if(n&&!seen.has(k)){seen.add(k);out.push(n)}}return out};
+    const sweeps=[...chunk(roster('atp'),30).map(c=>['atp',c]),...chunk(roster('wta'),30).map(c=>['wta',c])];
+    const noLink=REG.jour.filter(j=>!j[1]).map(j=>j[0]+(j[3]&&!/verify|profile|ITWA|journalism|directory|guide|alumni/i.test(j[3])?' ('+j[3].split(';')[0]+')':''));
+    if(noLink.length)sweeps.push(['jour',noLink]);
+    const pool=async(fns,k)=>{const out=[];let n=0;await Promise.all(Array.from({length:k},async()=>{while(n<fns.length){const i=n++;try{out[i]={status:'fulfilled',value:await fns[i]()}}catch(e){out[i]={status:'rejected',reason:e}}}}));return out};
+    const jourP=c=>`You write the off-court news feed of a tennis app. Today is ${nice()}.
+Find tennis articles published on or after ${sinceStr} by each of these tennis journalists. Search each name with the word tennis (for example "${c[0].split(' (')[0]} tennis"), open the article and keep it only if its publication date is on or after ${sinceStr}: ${c.join(', ')}.
+From those articles, report off-court and career news about ATP or WTA players and rising stars: relationships, coaching moves, sponsorships, awards, media moments, controversies, injuries as reported, withdrawals and schedule changes. Skip pure match results and previews.${AVOID}
+Return up to 10 items, the biggest first. Add "buzz": 1-100. Each "head" is a 4 to 7 word headline that carries the news on its own. "text" is one line of 15 to 22 words, present tense, plain, no clichés, giving the one detail that makes it matter; at most two numbers, no job titles, no first names after the headline. Put the journalist and outlet in "source", for example "Simon Briggs, The Telegraph", and set "tour" to the player's tour.
+- Injuries: attribute what was said. Never mention children; nothing personal about anyone under 18 beyond their tennis.
+Use only facts you found, and give each article's real publication date in "iso".
+Return only JSON: {"items":[{"player":"full name","tour":"atp|wta","rising":true or false,"type":"relationship|business|fashion|charity|media|lifestyle|controversy|health|coach|team|breakthrough","status":"confirmed|reported","head":"headline","text":"","buzz":0,"source":"original outlet, reporter or account","url":"https://... link to the original article or post","kind":"official|original|secondary|opinion|rumour","date":"e.g. 19 Dec","iso":"YYYY-MM-DD"}],"sources":[{"title":"","url":"https://..."}]}`;
+    const SW=await pool(sweeps.map(([t,c],i)=>()=>withT(ask(t==='jour'?jourP(c):`You write the off-court news feed of a tennis app. Today is ${nice()}.
+Check each of these ${t==='wta'?'WTA':'ATP'} players for news published on or after ${sinceStr}. Search each name with the word tennis and a recent date (for example "${c[0]}" tennis news ${new Date().toLocaleDateString('en-AU',{month:'long',year:'numeric'})}), open the article and keep it only if its publication date is on or after ${sinceStr}: ${c.join(', ')}.
+Off-court and career news: relationships, coaching moves, sponsorships, awards, media moments, controversies, injuries as reported, withdrawals and schedule changes. Skip pure match results and previews.${AVOID}
+Return up to 10 items, the biggest first. Add "buzz": 1-100. Each "head" is a 4 to 7 word headline that carries the news on its own. "text" is one line of 15 to 22 words, present tense, plain, no clichés, giving the one detail that makes it matter; at most two numbers, no job titles, no first names after the headline.
+- Sources: ${SRC}
+- Injuries: attribute what was said. Never mention children; nothing personal about anyone under 18 beyond their tennis.
+Use only facts you found, and give each article's real publication date in "iso".
+Return only JSON: {"items":[{"player":"full name","tour":"atp|wta","rising":true or false,"type":"relationship|business|fashion|charity|media|lifestyle|controversy|health|coach|team|breakthrough","status":"confirmed|reported","head":"headline","text":"","buzz":0,"source":"original outlet, reporter or account","url":"https://... link to the original article or post","kind":"official|original|secondary|opinion|rumour","date":"e.g. 19 Dec","iso":"YYYY-MM-DD"}],"sources":[{"title":"","url":"https://..."}]}`,'sweep-'+t+(i+1)),150000)),3);
+    SW.forEach((r,i)=>{if(r.status!=='fulfilled')return;const t0=sweeps[i][0];(r.value?.items||[]).filter(x=>x?.player&&x?.text&&recent(x)&&(!x.iso||x.iso>=sinceIso)).forEach((x,j)=>{const t=t0==='jour'?(x.tour==='wta'?'wta':'atp'):t0;const o={...x,tour:t,rising:!!x.rising,buzz:typeof x.buzz==='number'?x.buzz:40-j};const g=o.rising?'rising':t;(parts[g]=parts[g]||[]).push(o)});sources.push(...(r.value?.sources||[]))});
+    save(false);
+    for(let k=0;k<2;k++){
+      const all=[...(parts.atp||[]),...(parts.wta||[]),...(parts.rising||[])];
+      const n=pickTen(all,seen).length;if(n>=10||!all.length)break;
+      try{const v=await ask(`You write the off-court news feed of a tennis app. Today is ${nice()}.
+Find ${(10-n)*2} more tennis stories published in the last 3 days, across ATP and WTA top-100 players and rising stars (juniors and players 21 or under). Off-court and career news: relationships, coaching moves, sponsorships, awards, media moments, controversies, injuries as reported, wild cards and breakthroughs. Skip match results.
+Look beyond the usual outlets: national newspapers and broadcasters in the players' home countries, daily tennis news sites, and players' own posts as reported by an outlet.
+Do not repeat any of these: ${[...seen,...all].slice(0,60).map(x=>x.player+': '+x.text).join(' | ')}.
+- Each "head" is a 4 to 7 word headline that carries the news on its own. "text" is one line of 15 to 22 words, present tense, plain, no clichés, giving the one detail that makes it matter; at most two numbers, no job titles, no first names after the headline.
+- Sources: ${SRC}
+- Injuries: attribute what was said. "status": "confirmed" or "reported". Never mention children; nothing personal about anyone under 18 beyond their tennis.
+Use only facts you found.
+Return only JSON: {"items":[{"player":"full name","tour":"atp|wta","rising":true or false,"type":"relationship|business|fashion|charity|media|lifestyle|controversy|health|coach|team|breakthrough","status":"confirmed|reported","head":"headline","text":"","buzz":0,"source":"original outlet, reporter or account","url":"https://... link to the original article or post","kind":"official|original|secondary|opinion|rumour","date":"e.g. 19 Dec","iso":"YYYY-MM-DD"}],"sources":[{"title":"","url":"https://..."}]}`,'fill'+(k+1));
+        (v?.items||[]).filter(x=>x?.player&&x?.text&&recent(x)).forEach((x,i)=>{const t=x.tour==='wta'?'wta':'atp',o={...x,tour:t,rising:!!x.rising,buzz:typeof x.buzz==='number'?x.buzz:45-i};const g=o.rising?'rising':t;(parts[g]=parts[g]||[]).push(o)});sources.push(...(v?.sources||[]));
+      }catch(e){lastErr=e;break}
+    }
+    if(!save(true)){flog();throw lastErr||{message:'No stories came back.'}}
+  }catch(err){feedErr=err?.code==='not_granted'?'Claude access was not granted for this page.':err?.code==='rate_limited'?'Too many requests just now. Try again in a minute.':'Couldn\'t load the feed. '+(err?.message||'')}
+  feedLoading=false;drawFeed();
+}
+const cutoff=()=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-14);return d};
+const cutStr=()=>cutoff().toLocaleDateString('en-AU',{day:'numeric',month:'long',year:'numeric'});
+function recent(x){
+  let d=null;
+  if(/^\d{4}-\d{2}-\d{2}/.test(x?.iso||''))d=new Date(x.iso.slice(0,10)+'T12:00:00');
+  else if(x?.date){const t=new Date(x.date+' '+new Date().getFullYear()+' 12:00');if(!isNaN(t)){if(t>new Date(Date.now()+2*864e5))t.setFullYear(t.getFullYear()-1);d=t}}
+  return !d||isNaN(d)||d>=cutoff();
+}
+function itemDate(x){
+  if(/^\d{4}-\d{2}-\d{2}/.test(x?.iso||''))return new Date(x.iso.slice(0,10)+'T12:00:00');
+  if(x?.date){const t=new Date(x.date+' '+new Date().getFullYear()+' 12:00');if(!isNaN(t)){if(t>new Date(Date.now()+2*864e5))t.setFullYear(t.getFullYear()-1);return t}}
+  return null;
+}
+const score=(x,ref=Date.now())=>{const d=itemDate(x);const age=d?Math.max(0,(ref-d)/864e5):2;return (x.buzz||50)*Math.pow(.5,age/2)};
+function sameStory(x,y){if(x.player!==y.player)return false;const W=words(x),V=words(y);let c=0;W.forEach(w=>V.has(w)&&c++);return c/Math.max(1,Math.min(W.size,V.size))>=0.4||(x.type&&x.type===y.type&&['coach','relationship'].includes(x.type))}
+const grpOf=x=>x.rising?'rising':x.tour==='wta'?'wta':'atp';
+function balance(L){const r=[],p=[...L];while(p.length){const k=r.length>=2&&r[r.length-1].tour===r[r.length-2].tour?r[r.length-1].tour:null;let i=k?p.findIndex(x=>x.tour!==k):0;if(i<0)i=0;r.push(p.splice(i,1)[0])}return r}
+function pickTen(pool,seen,n=10){
+  const all=dedupe(pool.filter(x=>recent(x)&&!seen.some(y=>sameStory(x,y))).map(x=>({...x,_s:Math.round(score(x)*10)/10})),2);
+  const ageOf=x=>{const d=itemDate(x);return d?(Date.now()-d)/864e5:2};
+  const new3=all.filter(x=>ageOf(x)<=3.5),fresh=new3.length>=n?new3:[...new3,...all.filter(x=>ageOf(x)>3.5)];
+  const out=[],Q={atp:3,wta:3,rising:2};
+  for(const g in Q)out.push(...fresh.filter(x=>grpOf(x)===g).slice(0,Q[g]));
+  for(const x of fresh){if(out.length>=n)break;if(!out.includes(x))out.push(x)}
+  return balance(out.sort((a,b)=>b._s-a._s).slice(0,n));
+}
+let eds=LS.get('co-eds',{}),edSel=null;
+const edList=()=>Object.values(eds).filter(e=>e?.items?.length).sort((a,b)=>(b.ts||0)-(a.ts||0));
+function priorItems(){const cut=cutoff().getTime();return edList().filter(e=>e.day!==dayKey()&&(e.ts||0)>=cut).flatMap(e=>e.items)}
+function saveEd(items){
+  const ed={day:dayKey(),label:new Date().toLocaleDateString('en-AU',{weekday:'short',day:'numeric',month:'short'}),ts:Date.now(),when:stamp(),items};
+  eds[ed.day]=ed;const k=Object.keys(eds);if(k.length>30)delete eds[edList().pop().day];LS.set('co-eds',eds);
+  if(db)db.doc('eds/'+ed.day).set(clean(ed)).catch(()=>{});
+}
+let cands=LS.get('co-cands',{});
+const skey=x=>(x.player||'')+'|'+(x.text||'');
+function saveCands(items){
+  const c={day:dayKey(),label:new Date().toLocaleDateString('en-AU',{weekday:'short',day:'numeric',month:'short'}),ts:Date.now(),when:stamp(),items};
+  cands[c.day]=c;Object.keys(cands).filter(k=>k!==c.day&&(cands[k].ts||0)<Date.now()-7*864e5).forEach(k=>delete cands[k]);LS.set('co-cands',cands);
+  if(db)db.doc('cands/'+c.day).set(clean(c)).catch(()=>{});
+}
+function publishSel(){
+  const c=cands[dayKey()];if(!c)return;
+  const items=c.items.filter(x=>st.selK.has(skey(x))).sort((a,b)=>(b._s||0)-(a._s||0));items.splice(0,items.length,...balance(items));
+  if(!items.length)return;
+  saveEd(items);st.review=false;edSel=null;drawFeed();toast(`Published ${items.length} stor${items.length>1?'ies':'y'}`);scrollTo(0,0);
+}
+const mineKey=()=>favs.map(f=>f.name).sort().join('|');
+const mineFresh=()=>feedMine?.v===3&&feedMine?.day===dayKey()&&feedMine?.key===mineKey();
+async function runMine(force){
+  if(mineLoading||!favs.length||(!force&&mineFresh()))return;
+  if(!sample){mineErr='Needs Claude. Open this page in Claude.';drawFeed();return}
+  mineLoading=true;mineErr='';drawFeed();
+  const names=favs.map(f=>`${f.name} (${f.tour.toUpperCase()})`).join(', ');
+  try{
+    const v=await sample.json(`You write the off-court news feed of a tennis app. Today is ${nice()}.
+Search for off-court news about these players published in the last 14 days only (on or after ${cutStr()}): ${names}. Never include anything older.
+Cover each player where there is news. Off-court only: relationships (new partners, engagements, weddings, reported splits), personal milestones they shared, fashion and style, lifestyle, media, documentaries, podcasts, social media moments, coaching hires and splits, business and sponsorship deals, charity, awards, off-court controversies, and injuries or health news as reported. Skip match results.
+Return up to 15 items, ranked by buzz, biggest first. Add "buzz": 1-100.
+- Each "head" is a 4 to 7 word headline that carries the news on its own. "text" is one line of 15 to 22 words, present tense, plain, no clichés, giving the one detail that makes it matter; at most two numbers, no job titles, no first names after the headline.
+- Sources: ${SRC}
+- Injuries: attribute what was said; never your own diagnosis or recovery time.
+- "status": "confirmed" if the player, team or an official statement said it, else "reported".
+- Never mention children. No addresses or whereabouts.
+Use only facts you found.
+Return only JSON: {"items":[{"player":"full name exactly as given","type":"relationship|family|business|fashion|charity|media|lifestyle|controversy|health|coach|team","status":"confirmed|reported","head":"headline","text":"","buzz":0,"source":"original outlet, reporter or account","url":"https://... link to the original article or post","kind":"official|original|secondary|opinion|rumour","date":"e.g. 19 Dec","iso":"YYYY-MM-DD publication date"}],"sources":[{"title":"","url":"https://..."}]}`,webOK?{webSearch:true}:{});
+    const items=(v?.items||[]).filter(x=>x?.player&&x?.text&&recent(x)).map((x,i)=>({...x,tour:favOf(x.player)?.tour||tourFor(x.player),buzz:typeof x.buzz==='number'?x.buzz:50-i}));
+    feedMine={v:3,day:dayKey(),key:mineKey(),when:stamp(),items,sources:v?.sources||[]};LS.set('co-feedmine',feedMine);
+  }catch(err){mineErr=err?.code==='not_granted'?'Claude access was not granted for this page.':err?.code==='rate_limited'?'Too many requests just now. Try again in a minute.':'Couldn\'t load your players\' news.'}
+  mineLoading=false;drawFeed();
+}
+const STOP=new Set('reportedly report reports reported says said ahead season after with from their they this that into over will have been about part ways splits split parts confirms confirmed'.split(' '));
+const words=x=>new Set(String(x.text).toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w=>w.length>3&&!STOP.has(w)&&!String(x.player).toLowerCase().includes(w)));
+function dedupe(list,cap){
+  const out=[],per={};
+  [...list].sort((p,q)=>(q._s??q.buzz??0)-(p._s??p.buzz??0)).forEach(x=>{
+    const W=words(x);
+    const dup=out.some(y=>{if(y.player!==x.player)return false;const V=words(y);let c=0;W.forEach(w=>V.has(w)&&c++);return c/Math.max(1,Math.min(W.size,V.size))>=0.4||(x.type&&x.type===y.type&&['coach','relationship'].includes(x.type))});
+    if(dup)return;
+    if(cap&&(per[x.player]||0)>=cap)return;
+    per[x.player]=(per[x.player]||0)+1;out.push(x);
+  });
+  return out;
+}
+function mineItems(){
+  const names=new Set(favs.map(f=>f.name)),out=[],seen=new Set();
+  const add=x=>{if(!x?.text||!names.has(x.player)||!recent(x))return;const k=x.player+'|'+String(x.text).toLowerCase().slice(0,40);if(seen.has(k))return;seen.add(k);out.push(x)};
+  (feedMine?.items||[]).forEach(add);
+  (feed?.items||[]).forEach(add);
+  favs.forEach(f=>(briefs[f.name]?.b?.offcourt||[]).forEach(o=>add({...o,player:f.name,tour:f.tour,type:'lifestyle',buzz:20})));
+  return dedupe(out,0);
+}
+const NEWS_ONLY=true;const PUBLIC=!window.claude;if(PUBLIC)document.documentElement.classList.add('pub');
+function reviewBanner(){if(PUBLIC)return '';
+  const c=cands[dayKey()],pub=eds[dayKey()];
+  if(feedLoading&&!c)return `<div class="rvb"><div><b><span class="rvsp"></span>Finding today's candidate stories…</b><span>This takes a few minutes. You'll choose which ones go live.</span></div></div>`;
+  if(!c)return `<div class="rvb due"><div><b>No candidate stories for today yet</b><span>Only you can see this panel.</span></div><button class="rvbtn" id="fre">Find stories</button></div>`;
+  const left=c.items.filter(x=>!pub||!pub.items.some(y=>skey(y)===skey(x))).length;
+  return `<div class="rvb ${pub?'':'due'}"><div><b>${pub?`Today's edition is live · ${pub.items.length} stories`:`${c.items.length} stories waiting for your review`}</b><span>${pub?(left?`${left} more candidates you haven't published`:'Every candidate is published'):'Only you can see this panel. Nothing goes live until you publish.'}</span></div><button class="rvbtn" id="rvopen">${pub?'Edit':'Review'}</button></div>`;
+}
+function reviewHTML(){
+  const c=cands[dayKey()],pub=eds[dayKey()],L=c?.items||[];
+  if(!st.selK)st.selK=new Set(pub?pub.items.map(skey):L.slice(0,10).map(skey));
+  const n=L.filter(x=>st.selK.has(skey(x))).length;
+  let h=`<div class="rvh"><button class="rvx" id="rvclose" aria-label="Close review"><svg class="ic" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div><h2>Review today's stories</h2><p>${esc(c?.label||'')} · Tick the ones to publish. They're ranked by popularity and freshness.</p></div></div>`;
+  if(!L.length)h+=`<p class="fst">${feedLoading?'Finding candidate stories… this takes a few minutes.':'No candidates yet.'}</p>`;
+  h+=`<ul class="rvl">${L.map((x,i)=>{const k=skey(x),on=st.selK.has(k),t=x.tour==='wta'?'wta':'atp';return `<li><label class="rvr${on?' on':''}"><input type="checkbox" data-k="${esc(k)}"${on?' checked':''}><span class="rvn">${i+1}</span><span class="rvc"><span class="rvt"><span class="tt ${t}">${t.toUpperCase()}</span>${x.rising?'<span class="tt rise">RISING</span>':''}<b>${esc(x.head||x.player)}</b></span><span class="fx">${esc(x.text)}</span>${by(x)}</span></label></li>`}).join('')}</ul>`;
+  if(feedLoading&&L.length)h+=`<p class="fst ld"><i></i>Finding more stories…</p>`;
+  h+=`<div class="rvbar"><button class="rvsec" id="fre"${feedLoading?' disabled':''}>Find more</button><button class="rvpub" id="rvpub"${n?'':' disabled'}>${pub?'Update':'Publish'} ${n} stor${n===1?'y':'ies'}</button></div>`;
+  return h;
+}
+function drawFeed(){if(st.tab==='feed'&&feed?.ts){clearTimeout(drawFeed.t);drawFeed.t=setTimeout(()=>{LS.set('co-seen',feed.ts);const bd=document.getElementById('bdot');if(bd)bd.hidden=true},4000)}
+  const box=$('#feedbox');
+  if(st.tab!=='feed'){box.innerHTML='';return}
+  let h=st.tf==='mine'?'':`<div class="tabs tf" role="group" aria-label="Filter">${TF.map(([k,l])=>`<button data-tf="${k}" aria-pressed="${st.tf===k}">${l}</button>`).join('')}</div>`;
+  const item=(x,i)=>{const t=x.tour==='wta'?'wta':'atp',rep=x.status==='reported';return `<li class="fi"><div class="fh"><span class="rkn2">${i+1}</span><button class="fp" data-fp="${esc(x.player)}" data-ft="${t}">${x.head?`<span class="fhh">${esc(x.head)}</span>`:`<span class="tt ${t}">${t.toUpperCase()}</span>${x.rising?'<span class="tt rise">RISING</span>':''}${esc(x.player)}`}</button>${x.head?'':`<span class="ty">${esc(FTY[x.type]||'Off court')}</span>`}</div><div class="fx ${rep?'rep':''}">${esc(x.text)}</div>${x.head?`<div class="fmeta"><span class="tt ${t}">${t.toUpperCase()}</span>${x.rising?'<span class="tt rise">RISING</span>':''}${by(x)}</div>`:by(x)}</li>`};
+  if(st.tf==='mine'){
+    if(!favs.length){box.innerHTML=`<div class="emp"><span class="eball"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><clipPath id="bc3"><circle cx="50" cy="50" r="46"/></clipPath></defs><circle cx="50" cy="50" r="46" fill="#d4f53c"/><g clip-path="url(#bc3)" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M64 2c-8 20-30 38-62 50"/><path d="M98 56c-22 6-38 22-44 46"/></g><circle cx="50" cy="50" r="46" fill="none" stroke="rgba(0,0,0,.06)" stroke-width="2"/></svg></span><h3>No players yet</h3><p>Follow a few players and their off-court news will show up here.</p><button class="go" id="fadd">Pick players to follow</button><button class="lnk" id="fback">Back to trending stories</button></div>`;return}
+    const L=mineItems();
+    if(mineLoading)h+=`<p class="fst">${L.length?'Refreshing':'Finding off-court news for'} your ${favs.length} player${favs.length>1?'s':''}…</p>`;
+    if(L.length)h+=`<h3 class="gh" style="color:var(--pink)"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span style="color:var(--ink)">Off court · My players</span></h3><ul class="grp gl">${L.map(item).join('')}</ul>`;
+    else if(mineLoading)h+=`<div class="grp gl">${[1,2,3].map(()=>`<div class="inf"><div class="sk" style="width:40%"></div><div class="sk" style="width:90%"></div></div>`).join('')}</div>`;
+    else h+=`${mineErr?`<p class="err">${esc(mineErr)}</p>`:`<p class="fst">No off-court news for your players this month.</p>`}<button class="go" id="fre">${mineErr?'Try again':'Check again'}</button>`;
+    if(L.length&&feedMine)h+=`<div class="ffoot">Updated ${esc(feedMine.when)} · <button id="fre">Refresh</button></div>`;
+    box.innerHTML=h;return;
+  }
+  const it=(feed?.items||[]).filter(recent);
+  const miss=(feed?.missing||[]).filter(t=>st.tf==='all'||st.tf===t);
+  const match=x=>st.tf==='all'||(st.tf==='rising'?x.rising:(!x.rising&&x.tour===st.tf));
+  const L=edList(),todayEd=eds[dayKey()]||null,cur=(edSel&&eds[edSel])||todayEd||L[0]||null,past=!!(cur&&cur.day!==dayKey());
+  const base=cur?cur.items:[];
+  if(st.review===undefined&&cands[dayKey()]&&!eds[dayKey()])st.review=true;if(st.review){box.innerHTML=reviewHTML();return}
+  h+=reviewBanner();
+  const pool=base.filter(match),top=pool[0],rest=pool.slice(1),shown=rest;
+  const ix=cur?L.findIndex(e=>e.day===cur.day):-1,older=cur?L[ix+1]:null,newer=ix>0?L[ix-1]:null;
+  const dlab=past?cur.label:'Today';
+  const BALLSVG='<svg viewBox="0 0 100 100" aria-hidden="true"><defs><clipPath id="bc2"><circle cx="50" cy="50" r="46"/></clipPath></defs><circle cx="50" cy="50" r="46" fill="#d4f53c"/><g clip-path="url(#bc2)" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M64 2c-8 20-30 38-62 50"/><path d="M98 56c-22 6-38 22-44 46"/></g><circle cx="50" cy="50" r="46" fill="none" stroke="rgba(0,0,0,.06)" stroke-width="2"/></svg>';
+  if(feedLoading)h+=`<p class="fst ld"><i></i>${it.length?'Refreshing today\'s stories…':'Finding what\'s trending off court… this takes about a minute.'}</p>`;
+  if(!feedLoading&&feedErr&&it.length)h+=`<p class="err" style="padding:0 22px 10px">${esc(feedErr)}</p>`;
+  if(!cur){
+    if(false)h+=`<div class="feat skf"><span class="sk" style="width:30%;height:18px"></span><span class="sk" style="width:85%;height:26px;margin-top:18px"></span><span class="sk" style="width:65%;height:26px"></span><span class="sk" style="width:45%;height:14px;margin-top:16px"></span></div><ul class="cmp">${[1,2,3].map(n=>`<li><div class="crow"><span class="cr">${n}</span><span class="sk" style="width:60%;height:16px;margin:0"></span></div></li>`).join('')}</ul>`;
+    else h+=`<p class="fst">No published editions yet. Review today's stories to publish the first one.</p>`;
+    h+=tournCarousel();
+  }else{
+    if(miss.length&&!feedLoading)h+=`<p class="fst">Couldn't load ${miss.map(t=>t==='rising'?'Rising':t.toUpperCase()).join(' and ')} stories this time. <button class="tb" id="fre" style="font-size:13px;min-height:32px;padding:0">Try again</button></p>`;
+    h+=`<div class="dnav"><button id="dprev" ${older?`data-ed="${esc(older.day)}"`:'disabled'} aria-label="Previous day"><svg class="ic" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><span class="dlab">${esc(dlab)}${past?'':` · ${esc(new Date().toLocaleDateString('en-AU',{weekday:'short',day:'numeric',month:'short'}))}`}</span><button id="dnext" ${newer?`data-ed="${esc(newer.day)}"`:'disabled'} aria-label="Next day"><svg class="ic" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>`;
+    if(top){h+=`<div class="thd"><h3 class="gh"><span class="gi"><svg class="ic" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span><span>${st.tf==='all'?(past?`Top ${base.length} · ${esc(cur.label)}`:`Today’s top ${base.length}`):`${pool.length} of ${past?`the top ${base.length} · ${esc(cur.label)}`:`today’s top ${base.length}`}`}</span></h3></div>`;const t=top.tour==='wta'?'wta':'atp';h+=`<button class="feat" data-fp="${esc(top.player)}" data-ft="${t}"><span class="ftags"><span class="frk" aria-label="Number 1">1</span><span class="tt ${t}">${t.toUpperCase()}</span>${top.rising?'<span class="tt rise">RISING</span>':''}<span class="tt tstory">${past?'Top story · '+esc(cur.label):'Top story'}</span></span>${top.head?`<span class="fh2">${esc(top.head)}</span><span class="fl2">${esc(top.text)}</span>`:`<span class="fh2">${esc(top.text)}</span>`}<span class="fsrc">${esc(top.player)} · ${esc([top.source,top.date].filter(Boolean).join(' · '))}</span><span class="fball">${BALLSVG}</span></button>`}
+    if(shown.length){
+      const compact=false;
+      h+=compact?`<ul class="cmp">${shown.map((x,i)=>{const t=x.tour==='wta'?'wta':'atp';return `<li><button class="crow" data-fp="${esc(x.player)}" data-ft="${t}"><span class="cr">${i+1}</span><span class="tt ${t}">${t.toUpperCase()}</span><span class="cn">${esc(x.player)}</span><span class="cty">${esc(FTY[x.type]||'Off court')}</span></button></li>`}).join('')}</ul>`:`<ul class="grp gl">${shown.map((x,i)=>item(x,i+1)).join('')}</ul>`;
+    }else if(!top&&!miss.length)h+=`<p class="fst">No ${st.tf==='all'?'':st.tf==='rising'?'Rising ':st.tf.toUpperCase()+' '}stories in ${past?`the top 10 for ${esc(cur.label)}`:'today’s top 10'}.</p>`;
+    h+=tournCarousel();
+    const uq=[...new Map((feed?.sources||[]).filter(s=>/^https:\/\//.test(s?.url||'')).map(s=>[s.url,s])).values()].slice(0,12);
+    h+=past?`<div class="ffoot">Edition of ${esc(cur.label)}${todayEd?' · <button id="dtoday">Back to today</button>':''}</div>`:`<div class="ffoot">${feed?.day!==dayKey()?'Last updated':'Updated'} ${esc(feed?.when||cur?.when||'')}${feed?.partial&&!feedLoading?' (partly)':''} · <button id="fre">Refresh</button> · <span title="Journalists, publications, official tournament, player and coach channels, and podcasts">${ACTIVE} of 440 tracked sources in today's rotation</span>${uq.length?`<details><summary>${uq.length} source${uq.length>1?'s':''}</summary>${uq.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener" style="display:block;color:var(--mute);padding:3px 0;overflow-wrap:anywhere">${esc(s.title||s.url)}</a>`).join('')}</details>`:''}</div>`;
+  }
+  box.innerHTML=h;
+}
+function setTab(t){st.tab=t;LS.set('co-tab',t);if(t==='tourn'&&sample&&!tFresh())setTimeout(()=>runTourn(),0);$('#tab-feed').setAttribute('aria-pressed',t==='feed');$('#tab-mine').setAttribute('aria-pressed',t==='mine');$('#all').setAttribute('aria-label',t==='feed'?'Refresh feed':'Refresh all players');draw();if(t==='feed'&&sample&&!feedFresh())runFeed();if(t==='feed'&&sample&&st.tf==='mine'&&!mineFresh())runMine()}
+
+/* ---------- tournaments ---------- */
+let tourn=LS.get('co-tourn',null),tLoading=false,tErr='',tsnip=LS.get('co-tsnip',{}),tsLoad={},tsErr={};
+const tFresh=()=>tourn?.day===dayKey()&&tourn?.items?.length;
+const tid=t=>pid(t.name);
+const fmtD=d=>{const x=new Date(String(d)+'T12:00');return isNaN(x)?'':x.toLocaleDateString('en-AU',{day:'numeric',month:'short'})};
+const tDates=t=>{const a=fmtD(t.start),b=fmtD(t.end);return a&&b&&a!==b?`${a} – ${b}`:a||''};
+const TCOL=[['#1d5cff','#0a37c4'],['#14c2c9','#0a72b8'],['#4aa8ff','#1a5fd0'],['#2a4fb0','#0b2a6e'],['#7a5cff','#3b2bb8'],['#14b383','#0b6e8a']];
+const TIC=['<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/>','<circle cx="12" cy="12" r="8"/><path d="M6.5 6.5c3 3 3 8 0 11M17.5 6.5c-3 3-3 8 0 11"/>','<path d="M3 20h18M5 20V10h4v10M10 20V5h4v15M15 20v-8h4v8"/>','<ellipse cx="8" cy="7" rx="3.5" ry="4.5" transform="rotate(-35 8 7)"/><ellipse cx="16" cy="7" rx="3.5" ry="4.5" transform="rotate(35 16 7)"/><path d="M10 10.5l7 9M14 10.5l-7 9"/>','<path d="M12 3l2.6 5.6 6 .6-4.5 4 1.3 6-5.4-3.1-5.4 3.1 1.3-6-4.5-4 6-.6z"/>','<path d="M4 20l6-14 4 8 2-4 4 10z"/>'];
+const tIcon=(i,c='')=>`<svg class="ticon ${c}" viewBox="0 0 24 24">${TIC[i%TIC.length]}</svg>`;
+async function runTourn(force){
+  if(tLoading||(!force&&tFresh()))return;
+  if(!sample){tErr='Tournaments need Claude.';draw();return}
+  tLoading=true;tErr='';draw();
+  try{
+    const v=await askJ(`Today is ${nice()}. List the next 8 professional tennis events starting or still running from today, in date order: ATP and WTA tournaments, combined events, the United Cup and other team events, notable exhibitions such as the Kooyong Classic, and the next Grand Slam.
+For each: full name, a short display name of 3 words max, which tour, city, country, surface, start and end dates, and one line of 10 words max on the main storyline.
+Real current schedule only.
+Return only JSON: {"items":[{"name":"","short":"","tour":"ATP|WTA|ATP & WTA|Team|Exhibition","city":"","country":"","surface":"Hard|Clay|Grass","start":"YYYY-MM-DD","end":"YYYY-MM-DD","line":""}]}`);
+    const today=new Date();today.setHours(0,0,0,0);
+    const items=(v?.items||[]).filter(x=>x?.name&&x?.start).filter(x=>{const e=new Date((x.end||x.start)+'T23:00');return isNaN(e)||e>=today}).sort((a,b)=>String(a.start).localeCompare(String(b.start))).slice(0,10);
+    if(!items.length)throw{message:'No tournaments came back.'};
+    tourn={day:dayKey(),when:stamp(),ts:Date.now(),items};LS.set('co-tourn',tourn);if(db)db.doc('meta/tourn').set(clean(tourn)).catch(()=>{});
+  }catch(e){tErr=e?.code==='rate_limited'?'Too many requests just now. Try again in a minute.':'Couldn\'t load tournaments.'}
+  tLoading=false;draw();
+}
+async function runSnips(id,force){
+  const t=(tourn?.items||[]).find(x=>tid(x)===id);if(!t||tsLoad[id])return;
+  if(!force&&tsnip[id]?.day===dayKey())return;
+  if(!sample){tsErr[id]='News needs Claude.';draw();return}
+  tsLoad[id]=Date.now();tsErr[id]='';draw();
+  try{
+    const v=await askJ(`You write a tennis news app. Today is ${nice()}. Event: ${t.name} (${[t.city,t.country].filter(Boolean).join(', ')}, ${t.start} to ${t.end}, ${t.tour||''}).
+${(()=>{const n=(t.short||t.name).toLowerCase();const e=REG.events.find(e=>{const m=e[0].toLowerCase();return m.includes(n)||n.includes(m)||m.split(' ')[0]===n.split(' ')[0]&&m.split(' ')[0].length>4});return e&&e[1]?`Official site: ${e[1]}. Check its news, media centre and social channels first. `:''})()}Search the latest news about this event. Return 5 to 8 one-line snippets, 14 words max each, most interesting first: who has entered, withdrawals, defending champions, top seeds, wild cards, draw and schedule news, conditions, storylines and off-court angles. Prefer news from the last 30 days.
+- Sources: ${SRC}
+- Injuries: attribute what was said; never your own diagnosis.
+- "status": "confirmed" if official or said by the player or team, else "reported".
+- Never mention children.
+${STYLE}
+Return only JSON: {"items":[{"text":"","player":"name or ''","source":"original outlet, reporter or account","url":"https://... link to the original article or post","kind":"official|original|secondary|opinion|rumour","date":"e.g. 19 Dec","status":"confirmed|reported"}],"sources":[{"title":"","url":"https://..."}]}`);
+    const items=(v?.items||[]).filter(x=>x?.text).slice(0,8);
+    if(!items.length)throw{message:'No news came back.'};
+    tsnip[id]={day:dayKey(),when:stamp(),items,sources:v?.sources||[]};
+    const k=Object.keys(tsnip);if(k.length>30)delete tsnip[k[0]];
+    LS.set('co-tsnip',tsnip);if(db)db.doc('tsnips/'+id).set(clean(tsnip[id])).catch(()=>{});
+  }catch(e){tsErr[id]=e?.code==='rate_limited'?'Too many requests just now. Try again in a minute.':'Couldn\'t load news for this event.'}
+  delete tsLoad[id];draw();
+}
+function tcard(t,i){const [c1,c2]=TCOL[i%TCOL.length];return `<button class="tcd" data-tid="${esc(tid(t))}" style="--c1:${c1};--c2:${c2}">${tIcon(i)}<span class="tnm">${esc(t.short||t.name)}</span><span class="tdt">${esc(tDates(t))}</span></button>`}
+function tournCarousel(){if(NEWS_ONLY)return '';
+  const it=tourn?.items||[];
+  let h=`<div class="thd"><h3 class="gh"><span class="gi"><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><span>Upcoming tournaments</span></h3>${it.length?'<button class="seeall" id="tall">See all <span aria-hidden="true">→</span></button>':''}</div>`;
+  if(it.length)h+=`<div class="tcar" role="list">${it.slice(0,8).map(tcard).join('')}</div>`;
+  else if(tLoading)h+=`<div class="tcar">${[0,1,2].map(()=>'<div class="tcd sk2"></div>').join('')}</div>`;
+  else h+=`<p class="fst">${esc(tErr||'')} <button class="tb" id="tre2" style="font-size:13px;min-height:32px;padding:0">${tErr?'Try again':'Load tournaments'}</button></p>`;
+  return h;
+}
+function drawTournList(){
+  const box=$('#tournbox');if(!box)return;
+  if(st.tab!=='tourn'){box.innerHTML='';return}
+  const it=tourn?.items||[];
+  let h=`<div class="thd"><h3 class="gh"><span class="gi"><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><span>Upcoming tournaments</span></h3></div>`;
+  if(tLoading)h+=`<p class="fst">${it.length?'Refreshing':'Loading'} the schedule…</p>`;
+  if(it.length)h+=`<ul class="tlist">${it.map((t,i)=>{const [c1,c2]=TCOL[i%TCOL.length];const n=tsnip[tid(t)]?.items?.length;return `<li><button class="trow" data-tid="${esc(tid(t))}"><span class="ttile" style="--c1:${c1};--c2:${c2}">${tIcon(i)}</span><span class="tx2"><span class="tn2">${esc(t.name)}</span><span class="tm2">${esc(tDates(t))} · ${esc([t.city,t.tour].filter(Boolean).join(' · '))}</span>${t.line?`<span class="tl2">${esc(t.line)}</span>`:''}</span><span class="chev2">›</span></button></li>`}).join('')}</ul><div class="ffoot">Updated ${esc(tourn.when)} · <button id="tre2">Refresh</button></div>`;
+  else if(!tLoading)h+=`<p class="fst">${esc(tErr||'')}</p><button class="go" id="tre2">${tErr?'Try again':'Load tournaments'}</button>`;
+  box.innerHTML=h;
+}
+function drawTourn(){
+  const box=$('#card'),items=tourn?.items||[],i=items.findIndex(x=>tid(x)===st.tsel),t=items[i];
+  if(!t){box.innerHTML=`<div class="empty"><div><h2>Tournament not found</h2></div></div>`;return}
+  const [c1,c2]=TCOL[i%TCOL.length],s=tsnip[st.tsel],load=!!tsLoad[st.tsel],err=tsErr[st.tsel];
+  let h=`<div class="thero" style="--c1:${c1};--c2:${c2}">${tIcon(i,'big')}<span class="tt2">${esc(t.tour||'Tournament')}</span><h2>${esc(t.name)}</h2><div class="tmeta">${esc(tDates(t))}</div><div class="tmeta2">${esc([[t.city,t.country].filter(Boolean).join(', '),t.surface].filter(Boolean).join(' · '))}</div>${t.line?`<p class="tline">${esc(t.line)}</p>`:''}${load?`<div class="tstat">Gathering the latest news…</div>`:''}</div>`;
+  if(err)h+=`<p class="err">${esc(err)}</p>`;
+  if(s?.items?.length)h+=grp('What to know',`<ol class="wt">${s.items.map(x=>`<li>${esc(x.text)}<div class="src ${x.status==='reported'?'rep':''}">${x.status==='reported'?'Reported · ':''}${esc([x.source,x.date].filter(Boolean).join(', '))}</div></li>`).join('')}</ol>`,'var(--lime)');
+  else if(load)h+=grp('What to know',skel(3),'var(--lime)');
+  else h+=`<button class="go" id="tre">${err?'Try again':'Get the latest news'}</button>`;
+  const uq=[...new Map((s?.sources||[]).filter(x=>/^https:\/\//.test(x?.url||'')).map(x=>[x.url,x])).values()].slice(0,10);
+  if(s)h+=`<div class="ft">Updated ${esc(s.when)} · <button id="tre">Refresh</button>${uq.length?`<details><summary>${uq.length} source${uq.length>1?'s':''}</summary>${uq.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title||x.url)}</a>`).join('')}</details>`:''}</div>`;
+  box.innerHTML=h;
+}
+function openT(id){
+  st.tsel=id;st.sel=null;st.view='card';document.body.classList.add('v-card');
+  if(tsnip[id]?.day!==dayKey()){
+    if(db)db.doc('tsnips/'+id).get().then(sn=>{if(sn.exists){const v=sn.data();if(v?.day===dayKey()&&v.items?.length){tsnip[id]=clean(v);LS.set('co-tsnip',tsnip);draw();return}}runSnips(id)}).catch(()=>runSnips(id));
+    else runSnips(id);
+  }
+  draw();scrollTo(0,0);
+}
+
+function drawHome(){
+  drawFeed();drawBulk();drawTournList();
+  $('#mine').hidden=st.tab!=='mine';
+  const ul=$('#mine');
+  if(!favs.length){ul.innerHTML=`<li><button class="row" id="first"><span class="tx"><span class="t1" style="color:var(--blue)">Pick players to follow</span></span></button></li>`;$('#all').hidden=st.tab==='mine';return}
+  $('#all').hidden=false;
+  ul.innerHTML=favs.map(f=>{
+    const e=briefs[f.name],a=e?.a,inf=inflight[f.name];
+    const r=a?.rank?.now||rankRow(f.name,f.tour)?.rank;
+    const dot=inf&&(inf.a==='load'||inf.b==='load')?'load':fresh(f.name)?'fresh':'';
+    const sub=a?.next?.opponent?`vs ${a.next.opponent}`:a?.next?.event||(a?'No match yet':f.tour.toUpperCase());
+    const ini=f.name.split(' ').map(w=>w[0]).filter(Boolean).slice(0,1).concat(f.name.split(' ').slice(-1).map(w=>w[0])).join('').toUpperCase();
+    return `<li><button class="row ${f.name===st.sel?'on':''}" data-o="${esc(f.name)}"><span class="av ${f.tour}">${esc(ini)}</span><span class="tx"><span class="t1">${esc(f.name)}<i class="dot ${dot}"></i></span><span class="t2">${esc(sub)}</span></span>${r?`<span class="rc">${esc(r)}</span>`:''}</button></li>`}).join('');
+}
+
+/* ---------- card ---------- */
+const STEPS=['Checking rankings…','Finding the next match…','Reading the news…','Checking head-to-head…'];
+const skel=n=>`<div class="inf">${[90,70,80].slice(0,n).map(x=>`<div class="sk" style="width:${x}%"></div>`).join('')}</div>`;
+const IC={'What to know':'<path d="M4 5h16M4 12h16M4 19h10"/>','Watch for':'<circle cx="12" cy="12" r="3"/><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/>','Next match':'<circle cx="12" cy="12" r="9"/><path d="M5.6 5.6c3.6 3.6 3.6 9.2 0 12.8M18.4 5.6c-3.6 3.6-3.6 9.2 0 12.8"/>','Recent results':'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>','News':'<path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/>','Off court':'<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>'};
+const grp=(h,body,c='var(--blue)')=>`<h3 class="gh" style="color:${c}"><svg class="ic" viewBox="0 0 24 24">${IC[h]||''}</svg><span style="color:var(--ink)">${h}</span></h3><div class="grp gl">${body}</div>`;
+const KIND={official:'Official',opinion:'Opinion',rumour:'Unconfirmed'};
+const by=x=>{const k=KIND[x.kind],lab=k?k+' · ':x.status==='reported'?'Reported · ':'',src=x.url&&/^https:\/\//.test(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source||'Source')}</a>`:esc(x.source||'');return `<div class="src ${x.status==='reported'||x.kind==='rumour'?'rep':''}">${lab}${src}${x.date?', '+esc(x.date):''}</div>`};
+
+function drawCard(){
+  if(st.tsel){drawTourn();return}
+  const n=st.sel,box=$('#card');
+  if(!n){box.innerHTML=`<div class="empty"><div><h2>Who are you watching?</h2><p>Pick a player.</p></div></div>`;return}
+  const f=favOf(n)||{tour:tourFor(n)},e=briefs[n]||{},a=e.a,b=e.b,inf=inflight[n]||{};
+  const loadA=inf.a==='load',loadB=inf.b==='load';
+  const rk=a?.rank||{},now=rk.now||rankRow(n,f.tour)?.rank;
+  const ch=typeof rk.change4w==='number'&&rk.change4w?` <span class="${rk.change4w>0?'up':'dn'}">${rk.change4w>0?'▲':'▼'}${Math.abs(rk.change4w)}</span>`:'';
+  const fm=String(a?.form||'').toUpperCase().replace(/[^WL]/g,'').slice(0,10);
+  const fw=[...fm].filter(c=>c==='W').length;
+  const sw0=String(a?.season||'').match(/(\d+)\D+(\d+)/),sW=sw0?+sw0[1]:0,sL=sw0?+sw0[2]:0;
+  const sf=b?.surface,fW=+sf?.wins||0,fL=+sf?.losses||0;
+  const R=[[fm.length?fw/fm.length:null,'var(--lime)','Last '+(fm.length||10),fm.length?`${fw}-${fm.length-fw}`:'–'],[sW+sL?sW/(sW+sL):null,'var(--blue)','Season',sW+sL?`${sW}-${sL}`:'–'],[fW+fL?fW/(fW+fL):null,'var(--pink)',sf?.name||'Surface',fW+fL?Math.round(fW/(fW+fL)*100)+'%':'–']];
+  const rings=`<svg class="rings" viewBox="0 0 120 120" role="img" aria-label="Form rings">${R.map(([v,c],i)=>{const r=52-i*14,C=2*Math.PI*r;return `<circle cx="60" cy="60" r="${r}" stroke="${c}" opacity=".18"/>${v!==null?`<circle cx="60" cy="60" r="${r}" stroke="${c}" stroke-dasharray="${(C*v).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 60 60)"/>`:''}`}).join('')}</svg>`;
+  const leg=`<div class="leg">${R.map(([v,c,l,t])=>`<div><span><i style="background:${c}"></i>${esc(l)}</span><b>${esc(t)}</b></div>`).join('')}</div>`;
+  const status=(loadA||loadB)?`<div class="status" id="status">${a?'Refreshing · ':''}${STEPS[Math.floor((Date.now()-(inf.t0||Date.now()))/6000)%STEPS.length]}</div>`:'';
+  const nx0=a?.next;const hx=nx0?`<div class="hx">Next ${nx0.opponent?'vs '+esc(nx0.opponent):'· opponent not drawn yet'} <span>· ${esc([nx0.event,nx0.round].filter(Boolean).join(' '))}</span></div>`:'';
+  let h=`<div class="hd gl"><div><div class="k"><b class="${f.tour}">${f.tour.toUpperCase()}</b><button class="fol ${favOf(n)?'on':''}" id="fol">${favOf(n)?'Following':'+ Follow'}</button></div><h2>${esc(n)}</h2><div class="rkn">${now?`Rank <b>${esc(now)}</b>`:''}${ch}</div></div>${rings}${a?.headline?`<div class="hl2">${esc(a.headline)}</div>`:''}${leg}${hx}${status}</div>`;
+  const errs=(inf.a==='err'||inf.b==='err')?`<p class="err">${esc(inf.msg||'Couldn\'t load this brief.')}</p>`:'';
+  h+=errs;
+  if(!a&&!b&&!loadA&&!loadB&&!errs){box.innerHTML=h+`<button class="go" id="re">Get the brief</button>`;return}
+
+  if(a?.watch?.length)h+=grp('Watch for',`<ol class="wt">${a.watch.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`,'var(--lime)');
+  else if(loadA)h+=grp('Watch for',skel(3),'var(--lime)');
+
+  if(a){
+    const nx=a.next;
+    if(nx){
+      const hh=nx.h2h,w=+hh?.wins||0,l=+hh?.losses||0;
+      const opp=nx.opponent?String(nx.opponent).split(' ').slice(-1)[0]:'';
+      const lead=!nx.opponent?'':!(w+l)?'First meeting':w>l?`${esc(n.split(' ').slice(-1)[0])} leads ${w}-${l}`:w<l?`${esc(opp)} leads ${l}-${w}`:`Level ${w}-${l}`;
+      h+=grp('Next match',
+        `<div class="inf"><div class="kv"><span class="big">${nx.opponent?'vs '+esc(nx.opponent):'Opponent not drawn yet'}</span><span>${nx.oppRank?'No. '+esc(nx.oppRank):''}</span></div><div class="sub">${esc([nx.event,nx.round,nx.surface,nx.when||'Date to come'].filter(Boolean).join(' · '))}</div></div>`+
+        (lead?`<div class="inf"><div class="kv"><span>Head-to-head</span><span>${lead}</span></div>${w+l?`<div class="cap"><i style="flex:${w};background:var(--blue)"></i><i style="flex:${l};background:var(--coral)"></i></div>`:''}${hh?.last?`<div class="src">Last: ${esc(hh.last)}</div>`:''}</div>`:'')+
+        (nx.plan?.length?`<div class="inf"><ul class="pl">${nx.plan.slice(0,2).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:'')+
+        (nx.badBlood?`<div class="inf"><span class="bb">Bad blood</span>${esc(nx.badBlood)}</div>`:''));
+    }
+  }else if(loadA)h+=grp('Next match',skel(3));
+
+  if(b){
+    const oc=(b.offcourt||[]).filter(x=>x?.text&&recent(x)).slice(0,2);
+    h+=grp('Off court',oc.length?oc.map(x=>`<div class="inf"><div class="${x.status==='reported'?'rep':''}">${esc(x.text)}</div>${by(x)}</div>`).join(''):`<div class="inf none">Nothing off court in the last 14 days</div>`,'var(--pink)');
+    const ns=(b.news||[]).filter(x=>x?.text&&recent(x)).slice(0,2);
+    if(ns.length)h+=grp('News',ns.map(x=>`<div class="inf"><div>${esc(x.text)}</div>${by(x)}</div>`).join(''),'var(--violet)');
+    const rs=(b.results||[]).slice(0,3);
+    if(rs.length)h+=grp('Recent results',rs.map(r=>`<div class="inf kv"><span><span class="wl ${r.won?'w':'l'}">${r.won?'W':'L'}</span>${esc(r.opponent)}</span><span>${esc([r.round,r.event].filter(Boolean).join(' · '))}</span></div>`).join(''),'var(--mint)');
+  }else if(loadB)h+=grp('Off court',skel(2),'var(--pink)')+grp('News',skel(2),'var(--violet)')+grp('Recent results',skel(3),'var(--mint)');
+
+  const src=[...(a?.sources||[]),...(b?.sources||[])].filter(s=>/^https:\/\//.test(s?.url||''));
+  const uq=[...new Map(src.map(s=>[s.url,s])).values()].slice(0,10);
+  const stale=e.day&&e.day!==dayKey();
+  h+=`<div class="ft">${e.when?`Updated ${esc(e.when)}${stale?' (not today)':''} · `:''}<button id="re">${errs?'Try again':'Refresh'}</button>${uq.length?`<details><summary>${uq.length} source${uq.length>1?'s':''}</summary>${uq.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`).join('')}</details>`:''}${webOK||!sample?'':'<div>No live search. May be out of date.</div>'}</div>`;
+  box.innerHTML=h;
+}
+function draw(){drawHome();try{drawNav()}catch{};const bd=document.getElementById('bdot');if(bd)bd.hidden=!(feed?.ts&&feed.ts>(LS.get('co-seen',0)||0));if(st.view==='card'||matchMedia('(min-width:900px)').matches)drawCard()}
+
+function open(n){
+  st.tsel=null;st.sel=n;st.view='card';document.body.classList.add('v-card');
+  if(!fresh(n))enqueue(n);
+  draw();scrollTo(0,0);
+}
+function home(){st.view='home';document.body.classList.remove('v-card');draw()}
+function step(d){if(st.tsel){const L=tourn?.items||[];if(!L.length)return;const i=L.findIndex(x=>tid(x)===st.tsel);openT(tid(L[(i+d+L.length)%L.length]));return}if(!favs.length)return;const i=favs.findIndex(f=>f.name===st.sel);const j=(i+d+favs.length)%favs.length;open(favs[j].name)}
+
+/* ---------- picker ---------- */
+function plist(){if(st.tour==='rising'){const r=ranks.rising?.players||[],nm=new Set(r.map(p=>p.name));return [...r,...RISE_SEED.filter(p=>!nm.has(p.name))]}
+  const r=ranks[st.tour]?.players||[],names=new Set(r.map(p=>p.name));return [...r,...SEED[st.tour].filter(n=>!names.has(n)).map(n=>({name:n}))]}
+function drawPicker(){
+  const r=ranks[st.tour];
+  const nn=r?.players?.length||0;$('#src').textContent=nn?`${nn>=95?'Top 100':nn+' of the top 100 loaded'}${/^\d{4}-\d{2}-\d{2}$/.test(r.asOf||'')?' · '+new Date(r.asOf+'T12:00').toLocaleDateString(undefined,{day:'numeric',month:'short'}):''}`:'Starter list';
+  $('#t-atp').setAttribute('aria-pressed',st.tour==='atp');$('#t-wta').setAttribute('aria-pressed',st.tour==='wta');$('#t-rising').setAttribute('aria-pressed',st.tour==='rising');
+  if(st.tour==='rising')$('#src').textContent=ranks.rising?.players?.length?`${ranks.rising.players.length} rising stars`:'Starter list';
+  const q=st.q.trim().toLowerCase();
+  const all=plist().filter(p=>!q||p.name.toLowerCase().includes(q));
+  $('#plist').innerHTML=all.length?all.map(p=>`<li class="pli"><button class="row" data-po="${esc(p.name)}"><span class="rk">${p.rank?esc(p.rank):''}</span><span class="tx"><span>${st.tour==='rising'?`<span class="tt ${p.tour==='wta'?'wta':'atp'}" style="margin-right:6px">${p.tour==='wta'?'WTA':'ATP'}</span>`:''}${esc(p.name)}</span>${p.note?`<span class="t2">${esc(p.note)}</span>`:''}${fresh(p.name)?'<span class="t2">Briefed today</span>':''}</span></button><button class="ckb" data-p="${esc(p.name)}" aria-pressed="${!!favOf(p.name)}" aria-label="${favOf(p.name)?'Unfollow':'Follow'} ${esc(p.name)}"><span class="ck">${favOf(p.name)?'✓':''}</span></button></li>`).join(''):q?`<li><button class="row" data-p="${esc(st.q.trim())}" aria-pressed="false"><span class="tx"><span style="color:var(--tint)">Add “${esc(st.q.trim())}”</span></span></button></li>`:'';
+  $('#sht').textContent=favs.length?'Follow players':'Pick 3 players';
+}
+function sheet(on){$('#sheet').classList.toggle('on',on);if(on){drawPicker();autoRanks();setTimeout(()=>$('#q').focus(),50)}else{draw();if(st.tab==='feed'&&st.tf==='mine'&&!mineFresh())runMine()}}
+function autoRanks(){if(!sample)return;if(st.tour==='rising'?!(ranks.rising?.players?.length):(ranks[st.tour]?.players?.length||0)<95)loadRanks()}
+async function askJ(p){
+  try{return await sample.json(p,webOK?{webSearch:true}:{})}
+  catch(e){if(e?.code==='rate_limited'||e?.code==='not_granted')throw e;const r=await sample(p+'\nReply with the JSON object only.',webOK?{webSearch:true}:{});const t=r.text||'',i=t.indexOf('{'),j=t.lastIndexOf('}');if(i<0||j<i)throw{message:'no JSON'};return JSON.parse(t.slice(i,j+1))}
+}
+async function fetchRanks(tr){
+  const T=tr==='atp'?'ATP (men\'s)':'WTA (women\'s)';
+  const chunks=[[1,25],[26,50],[51,75],[76,100]];
+  const R=await Promise.allSettled(chunks.map(([a,b])=>askJ(`Today is ${nice()}. Look up the current official ${T} singles rankings (the latest weekly list on ${tr==='atp'?'atptour.com':'wtatennis.com'}, or a news report of that list).
+List the players ranked ${a} to ${b} inclusive, in rank order. Only those ranks. Real current data only; leave out any rank you cannot confirm.
+Return only JSON: {"asOf":"YYYY-MM-DD of the ranking list or ''","players":[{"rank":${a},"name":"full name","country":"3-letter code"}]}`)));
+  const map=new Map();(ranks[tr]?.players||[]).forEach(p=>{if(p?.rank)map.set(+p.rank,p)});
+  let asOf=ranks[tr]?.asOf||'',got=0;
+  R.forEach((r,i)=>{if(r.status!=='fulfilled')return;const [a,b]=chunks[i];const v=r.value;if(/^\d{4}-\d{2}-\d{2}$/.test(v?.asOf||''))asOf=v.asOf;(v?.players||[]).forEach(p=>{const k=+p?.rank;if(p?.name&&k>=a&&k<=b){map.set(k,{rank:k,name:p.name,country:p.country||''});got++}})});
+  if(!got)return false;
+  const seen=new Set(),players=[...map.values()].sort((x,y)=>x.rank-y.rank).filter(p=>!seen.has(p.name)&&seen.add(p.name));
+  ranks[tr]={asOf,ts:Date.now(),players};LS.set('tb-ranks',ranks);if(db)db.doc('meta/ranks').set(clean(ranks)).catch(()=>{});
+  return true;
+}
+async function fetchRising(){
+  try{
+    const v=await askJ(`Today is ${nice()}. List 24 of tennis's most talked-about rising stars right now: the top ITF junior boys and girls, and players aged 21 or under ranked outside the ATP and WTA top 100. Include Guto Miguel and Cruz Hewitt if they still fit. Roughly half boys/men and half girls/women.
+For each, a short note of 8 words max on why they matter, e.g. "ITF junior No. 1, age 17" or "Won first Challenger title".
+Real current data only.
+Return only JSON: {"players":[{"name":"full name","tour":"atp|wta","age":number or null,"note":""}]}`);
+    const ps=(v?.players||[]).filter(p=>p?.name).map(p=>({name:p.name,tour:p.tour==='wta'?'wta':'atp',note:String(p.note||'').slice(0,60)}));
+    if(!ps.length)return false;
+    ranks.rising={ts:Date.now(),players:ps};LS.set('tb-ranks',ranks);if(db)db.doc('meta/ranks').set(clean(ranks)).catch(()=>{});return true;
+  }catch{return false}
+}
+async function loadRanks(){
+  if(!sample){toast('Rankings need Claude');return}
+  if(ranksBusy)return;ranksBusy=true;const tr=st.tour;
+  const b=$('#rk');b.disabled=true;b.textContent='Updating…';
+  if(!await (tr==='rising'?fetchRising():fetchRanks(tr)))toast('Couldn\'t update the list');
+  ranksBusy=false;b.disabled=false;b.textContent='Update rankings';drawPicker();
+}
+
+/* ---------- brief everyone ---------- */
+function listAll(){const out=[];for(const t of['atp','wta']){const r=ranks[t]?.players||[],names=new Set(r.map(p=>p.name));[...r,...SEED[t].filter(n=>!names.has(n)).map(n=>({name:n}))].slice(0,100).forEach(p=>out.push({name:p.name,tour:t}))}return out}
+async function briefAll(){
+  if(!sample){toast('Briefs need Claude. Open this page in Claude.');return}
+  bulk={on:true,msg:''};drawBulk();
+  for(const t of['atp','wta'])if((ranks[t]?.players?.length||0)<95){bulk.msg=`Loading the ${t==='atp'?'men\'s':'women\'s'} top 100…`;drawBulk();await fetchRanks(t)}
+  if(!bulk.on)return;
+  bulk.msg='';
+  const L=listAll();L.forEach(p=>{if(!favOf(p.name))tourOf[p.name]=p.tour});LS.set('co-tours',tourOf);
+  L.forEach(p=>enqueue(p.name));
+  drawBulk();
+}
+function stopBulk(){queue.length=0;if(bulk){bulk.on=false;bulk.msg='Stopped. Players already briefed are kept.'}drawBulk()}
+function drawBulk(){
+  const box=$('#bulkbox');if(!box)return;
+  if(st.tab!=='mine'){box.innerHTML='';return}
+  const L=listAll(),done=L.filter(p=>fresh(p.name)).length,run=Object.values(inflight).filter(i=>i.a==='load'||i.b==='load').length;
+  const active=bulk?.on&&(queue.length||run);
+  if(bulk?.on&&!queue.length&&!run&&!bulk.msg){bulk.on=false;bulk.msg=done>=L.length?'All done for today.':''}
+  const note=bulk?.msg||(active?`${run} in progress · ${queue.length} waiting · keep this page open`:'Researches every top-100 man and woman. Takes an hour or two, uses your Claude usage, and saves for every device.');
+  box.innerHTML=`<h3 class="gh" style="color:var(--blue)"><svg class="ic" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span style="color:var(--ink)">Top 100 men &amp; women</span></h3><div class="grp gl bulk"><div class="inf"><div class="kv"><span>Briefed today</span><span>${done} / 200</span></div><div class="cap"><i style="flex:${done||0.0001};background:var(--blue)"></i><i style="flex:${(L.length-done)||0.0001};background:var(--fill)"></i></div><div class="src">${esc(note)}</div><button class="bbtn ${active?'stop':''}" id="${active?'bstop':'ball'}">${active?'Stop':done?(done>=L.length?'Refresh all 200':'Resume — brief the rest'):'Brief all 200'}</button></div></div>`;
+}
+
+/* ---------- copy ---------- */
+function copyText(){
+  if(st.tsel){const t=(tourn?.items||[]).find(x=>tid(x)===st.tsel),s=tsnip[st.tsel];if(!t||!s?.items?.length){toast('Nothing to copy yet');return}navigator.clipboard.writeText([`${t.name} (${tDates(t)})`,...s.items.map(x=>'• '+x.text)].join('\n')).then(()=>toast('Copied for your group chat'),()=>toast('Couldn\'t copy'));return}
+  const n=st.sel,e=briefs[n];if(!e?.a){toast('Nothing to copy yet');return}
+  const a=e.a,b=e.b||{},nx=a.next;
+  const L=[`${n}${a.rank?.now?` (No. ${a.rank.now})`:''}`];
+  if(nx)L.push(`Next: ${nx.opponent?'vs '+nx.opponent:'opponent not drawn yet'}${nx.event?', '+nx.event:''}${nx.h2h&&(nx.h2h.wins||nx.h2h.losses)?` · H2H ${nx.h2h.wins}-${nx.h2h.losses}`:''}`);
+  (a.watch||[]).slice(0,3).forEach(w=>L.push('• '+w));
+  navigator.clipboard.writeText(L.join('\n')).then(()=>toast('Copied for your group chat'),()=>toast('Couldn\'t copy'));
+}
+
+/* ---------- events ---------- */
+$('#add').addEventListener('click',()=>sheet(true));
+$('#done').addEventListener('click',()=>sheet(false));
+$('#scrim').addEventListener('click',()=>sheet(false));
+$('#t-atp').addEventListener('click',()=>{st.tour='atp';drawPicker();autoRanks()});
+$('#t-wta').addEventListener('click',()=>{st.tour='wta';drawPicker();autoRanks()});
+$('#t-rising').addEventListener('click',()=>{st.tour='rising';drawPicker();autoRanks()});
+$('#q').addEventListener('input',e=>{st.q=e.target.value;drawPicker()});
+$('#rk').addEventListener('click',loadRanks);
+$('#plist').addEventListener('click',e=>{const o=e.target.closest('[data-po]');if(o){tourOf[o.dataset.po]=st.tour==='rising'?((ranks.rising?.players||RISE_SEED).find(p=>p.name===o.dataset.po)?.tour||'atp'):st.tour;LS.set('co-tours',tourOf);sheet(false);open(o.dataset.po);return}const p=e.target.closest('[data-p]');if(!p)return;const n=p.dataset.p;if(favOf(n))favs=favs.filter(f=>f.name!==n);else favs.push({name:n,tour:st.tour==='rising'?tourFor(n):st.tour});LS.set('co-favs',favs);drawPicker()});
+$('#mine').addEventListener('click',e=>{if(e.target.closest('#first')){sheet(true);return}const o=e.target.closest('[data-o]');if(o)open(o.dataset.o)});
+$('#all').addEventListener('click',()=>{if(st.tab==='tourn'){runTourn(true);return}if(st.tab==='feed'){st.tf==='mine'?runMine(true):runFeed(true);return}favs.forEach(f=>{if(!inflight[f.name])enqueue(f.name,true)});toast(`Refreshing ${favs.length} players`)});
+$('#back').addEventListener('click',home);
+$('#prev').addEventListener('click',()=>step(-1));
+$('#next').addEventListener('click',()=>step(1));
+$('#copy').addEventListener('click',copyText);
+$('#card').addEventListener('click',e=>{if(e.target.id==='tre'&&st.tsel){runSnips(st.tsel,true);return}if(e.target.id==='re'&&st.sel){delete inflight[st.sel];enqueue(st.sel,true)}if(e.target.id==='fol'&&st.sel){const n=st.sel;if(favOf(n))favs=favs.filter(f=>f.name!==n);else favs.push({name:n,tour:tourFor(n)});LS.set('co-favs',favs);toast(favOf(n)?'Following '+n:'Unfollowed');draw()}});
+$('#tab-feed').addEventListener('click',()=>setTab('feed'));
+$('#tournbox').addEventListener('click',e=>{if(e.target.closest('#tre2')){runTourn(true);return}const tc=e.target.closest('[data-tid]');if(tc)openT(tc.dataset.tid)});
+function drawNav(){const on=st.tab==='tourn'?'nav-tour':st.tab==='mine'?'':st.tf==='mine'?'nav-off':'nav-home';['nav-home','nav-tour','nav-players','nav-off'].forEach(i=>{const b=$('#'+i);if(b)b.setAttribute('aria-current',i===on?'page':'false')})}
+$('#nav-home').addEventListener('click',()=>{st.tf=st.tf==='mine'?'all':st.tf;LS.set('co-tf',st.tf);setTab('feed');home();scrollTo(0,0)});
+$('#nav-tour').addEventListener('click',()=>{setTab('tourn');home();scrollTo(0,0)});
+$('#nav-players').addEventListener('click',()=>{if(st.tour==='rising')st.tour='atp';sheet(true)});
+$('#nav-off').addEventListener('click',()=>{st.tf='mine';LS.set('co-tf','mine');setTab('feed');home();scrollTo(0,0);if(!mineFresh())runMine()});
+$('#bulkbox').addEventListener('click',e=>{if(e.target.id==='ball')briefAll();if(e.target.id==='bstop')stopBulk()});
+$('#tab-mine').addEventListener('click',()=>setTab('mine'));
+$('#feedbox').addEventListener('change',e=>{const k=e.target.dataset?.k;if(k==null)return;if(!st.selK)st.selK=new Set();e.target.checked?st.selK.add(k):st.selK.delete(k);const y=scrollY;drawFeed();scrollTo(0,y)});
+$('#feedbox').addEventListener('click',e=>{if(e.target.closest('#fback')){st.tf='all';LS.set('co-tf','all');draw();return}const dn=e.target.closest('#dprev,#dnext');if(dn&&!dn.disabled){const d=dn.dataset.ed;edSel=d&&d!==dayKey()?d:null;drawFeed();$('#feedbox').scrollIntoView({block:'start'});return}if(e.target.closest('#dtoday')){edSel=null;drawFeed();return}if(e.target.closest('#tall')){setTab('tourn');scrollTo(0,0);return}if(e.target.closest('#tre2')){runTourn(true);return}const tc=e.target.closest('[data-tid]');if(tc){openT(tc.dataset.tid);return}const c=e.target.closest('[data-tf]');if(c){st.tf=c.dataset.tf;LS.set('co-tf',st.tf);drawFeed();if(st.tf==='mine'&&!mineFresh())runMine();return}if(e.target.id==='fadd'){sheet(true);return}if(e.target.id==='fre'){st.tf==='mine'?runMine(true):runFeed(true);return}if(e.target.closest('#rvopen')){st.review=true;st.selK=null;drawFeed();scrollTo(0,0);return}if(e.target.closest('#rvclose')){st.review=false;drawFeed();return}if(e.target.closest('#rvpub')){publishSel();return}const p=e.target.closest('[data-fp]');if(p&&!NEWS_ONLY){tourOf[p.dataset.fp]=p.dataset.ft;LS.set('co-tours',tourOf);open(p.dataset.fp)}});
+addEventListener('keydown',e=>{if($('#sheet').classList.contains('on')){if(e.key==='Escape')sheet(false);return}if(e.target.matches('input'))return;if(e.key==='ArrowRight'||e.key==='ArrowDown'){if(st.sel){e.preventDefault();step(1)}}if(e.key==='ArrowLeft'||e.key==='ArrowUp'){if(st.sel){e.preventDefault();step(-1)}}});
+let tx=null,ty=null;
+$('#card').addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+$('#card').addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;tx=null;if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.5)step(dx<0?1:-1)},{passive:true});
+const tick=setInterval(()=>{const s=$('#status');if(!s||!st.sel)return;const inf=inflight[st.sel];if(!inf)return;s.textContent=(briefs[st.sel]?.a?'Refreshing · ':'')+STEPS[Math.floor((Date.now()-inf.t0)/6000)%STEPS.length]},1000);
+
+if(NEWS_ONLY){st.tab='feed';if(st.tf==='mine')st.tf='all'}
+const hot=window.claude?.hot;
+hot?.snapshot(()=>({view:st.view,sel:st.sel,tour:st.tour,tab:st.tab}));
+const start=d=>{
+  if(d?.tour)st.tour=d.tour;
+  if(d?.tab&&!NEWS_ONLY)st.tab=d.tab;
+  if(d?.sel&&briefs[d.sel]){st.sel=d.sel;if(d.view==='card'){st.view='card';document.body.classList.add('v-card')}}
+  else if(favs.length&&matchMedia('(min-width:900px)').matches)st.sel=favs[0].name;
+  setTab(st.tab);
+};
+hot?.ready?hot.ready(start):start(hot?.data??{});
+
+let dbGot={};const dbReady=new Promise(r=>{dbGot.r=r;setTimeout(r,5000)});const gotSnap=k=>{dbGot[k]=1;if(dbGot.eds&&dbGot.feed)dbGot.r()};
+if(PUBLIC){fetch('editions.json?v='+Date.now()).then(r=>r.json()).then(d=>{eds=d;st.review=false;drawFeed()}).catch(()=>{})}
+window.claude?.use?.('db').then(d=>{
+  db=d;if(!d){dbGot.r();return}
+  d.collection('briefs').onSnapshot(sn=>{let ch=false;sn.docs.forEach(x=>{const v=x.data();if(!v?.name)return;const cur=briefs[v.name];if(!cur||(v.ts||0)>(cur.ts||0)){briefs[v.name]=clean(v);if(v.tour&&!favOf(v.name))tourOf[v.name]=v.tour;ch=true}});if(ch){saveBriefs();draw()}},()=>{});
+  d.doc('meta/tourn').onSnapshot(sn=>{if(!sn.exists)return;const v=sn.data();if(v?.items?.length&&(!tourn||(v.ts||0)>(tourn.ts||0))){tourn=clean(v);LS.set('co-tourn',tourn);draw()}},()=>{});
+  d.collection('cands').onSnapshot(sn=>{let ch=false;sn.docs.forEach(x=>{const v=x.data();if(v?.day&&v.items?.length&&(!cands[v.day]||(v.ts||0)>(cands[v.day].ts||0))){cands[v.day]=clean(v);ch=true}});if(ch){LS.set('co-cands',cands);drawFeed()}},()=>{});
+  d.collection('eds').onSnapshot(sn=>{gotSnap('eds');let ch=false;sn.docs.forEach(x=>{const v=x.data();if(v?.day&&v.items?.length&&(!eds[v.day]||(v.ts||0)>(eds[v.day].ts||0))){eds[v.day]=clean(v);ch=true}});if(ch){LS.set('co-eds',eds);drawFeed()}},()=>gotSnap('eds'));
+  d.doc('meta/feed2').onSnapshot(sn=>{gotSnap('feed');if(!sn.exists)return;const v=sn.data();if(v?.items?.length&&(!feed||(v.ts||0)>(feed.ts||0))){feed=clean(v);LS.set('co-feed2',feed);drawFeed()}},()=>gotSnap('feed'));
+  d.doc('meta/ranks').onSnapshot(sn=>{if(!sn.exists)return;const v=sn.data();let ch=false;for(const t of['atp','wta','rising'])if(v?.[t]?.players?.length&&(v[t].ts||0)>(ranks[t]?.ts||0)){ranks[t]=clean(v[t]);ch=true}if(ch){LS.set('tb-ranks',ranks);draw();if($('#sheet').classList.contains('on'))drawPicker()}},()=>{});
+}).catch(()=>dbGot.r());
+window.claude?.use?.('sample').then(async s=>{
+  sample=s;
+  if(s){try{webOK=!!(await s.limits())?.webSearch}catch{}}
+  draw();
+  await dbReady;
+  if(st.tab==='feed'&&!feedFresh())runFeed();
+  if(!tFresh())runTourn();
+  if(st.tab==='feed'&&st.tf==='mine'&&!mineFresh())runMine();
+}).catch(()=>{});
+}
+</script>
+</body>
+</html>
