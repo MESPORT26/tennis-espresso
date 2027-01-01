@@ -703,7 +703,8 @@ function pickTen(pool,seen,n=10){
   return balance(out.sort((a,b)=>b._s-a._s).slice(0,n));
 }
 let eds=LS.get('co-eds',{}),edSel=null;
-const edList=()=>Object.values(eds).filter(e=>e?.items?.length).sort((a,b)=>(b.ts||0)-(a.ts||0));
+const edDay=e=>{const p=String(e?.day||'').split('-').map(Number);return p.length===3?new Date(p[0],p[1]-1,p[2]).getTime():0};
+const edList=()=>Object.values(eds).filter(e=>e?.items?.length).sort((a,b)=>(edDay(b)-edDay(a))||((b.ts||0)-(a.ts||0)));
 function priorItems(){const cut=cutoff().getTime();return edList().filter(e=>e.day!==dayKey()&&(e.ts||0)>=cut).flatMap(e=>e.items)}
 function saveEd(items){
   const ed={day:dayKey(),label:new Date().toLocaleDateString('en-AU',{weekday:'short',day:'numeric',month:'short'}),ts:Date.now(),when:stamp(),items};
